@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+		"scrape": "node scripts/scrape-questions.mts"
   },
   "dependencies": {
     "@types/react-gtm-module": "^2.0.1",

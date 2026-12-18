@@ -1,0 +1,5078 @@
+[
+	{
+		"id": "BK-0",
+		"game": "Banjo-Kazooie",
+		"question": "Spiral Mountain's got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"8",
+			"7"
+		],
+		"correctAnswer": "8",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-1",
+		"game": "Banjo-Kazooie",
+		"question": "In Spiral Mountain, fields are green, which veggie baddie isn't seen?",
+		"answers": [
+			"Topper The Carrot",
+			"Colliwobble The Cauliflower",
+			"Spuddy The Potato"
+		],
+		"correctAnswer": "Spuddy The Potato",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-2",
+		"game": "Banjo-Kazooie",
+		"question": "You found enough, you know the score, how many notes for the 1st note door?",
+		"answers": [
+			"100",
+			"75",
+			"50"
+		],
+		"correctAnswer": "50",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-3",
+		"game": "Banjo-Kazooie",
+		"question": "Me and her look just the same, Grunty's sister what's her name?",
+		"answers": [
+			"Brentilda",
+			"Bruntella",
+			"Boghandle"
+		],
+		"correctAnswer": "Brentilda",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-4",
+		"game": "Banjo-Kazooie",
+		"question": "You found enough, you know the score, how many notes for the 2nd note door?",
+		"answers": [
+			"180",
+			"75",
+			"50"
+		],
+		"correctAnswer": "180",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-5",
+		"game": "Banjo-Kazooie",
+		"question": "You found enough, you know the score, how many notes for the 3rd note door?",
+		"answers": [
+			"100",
+			"75",
+			"260"
+		],
+		"correctAnswer": "260",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-6",
+		"game": "Banjo-Kazooie",
+		"question": "You found enough, you know the score, how many notes for the 4th note door?",
+		"answers": [
+			"100",
+			"75",
+			"350"
+		],
+		"correctAnswer": "350",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-7",
+		"game": "Banjo-Kazooie",
+		"question": "You found enough, you know the score, how many notes for the 5th note door?",
+		"answers": [
+			"100",
+			"75",
+			"450"
+		],
+		"correctAnswer": "450",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-8",
+		"game": "Banjo-Kazooie",
+		"question": "You found enough, you know the score, how many notes for the 6th note door?",
+		"answers": [
+			"100",
+			"75",
+			"640"
+		],
+		"correctAnswer": "640",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-9",
+		"game": "Banjo-Kazooie",
+		"question": "You found enough, you know the score, how many notes for the 7th note door?",
+		"answers": [
+			"100",
+			"765",
+			"50"
+		],
+		"correctAnswer": "765",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-10",
+		"game": "Banjo-Kazooie",
+		"question": "Gruntilda's Lair got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"1",
+			"7"
+		],
+		"correctAnswer": "1",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-11",
+		"game": "Banjo-Kazooie",
+		"question": "In Mumbo's Village in the middle, which tall object solves this riddle?",
+		"answers": [
+			"Lu-Be-Ju the Totem Pole",
+			"Juju the Totem Pole",
+			"Tojo the Totem Pole"
+		],
+		"correctAnswer": "Juju the Totem Pole",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-12",
+		"game": "Banjo-Kazooie",
+		"question": "In Mumbo's Mountain you don't know, what does that big gorilla throw?",
+		"answers": [
+			"Oranges",
+			"Chocolates",
+			"Barrels"
+		],
+		"correctAnswer": "Oranges",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-13",
+		"game": "Banjo-Kazooie",
+		"question": "On Mumbo's Mountain in the lake, what's in there make no mistake?",
+		"answers": [
+			"A school of fish",
+			"A dirty hippo",
+			"A hungry shark"
+		],
+		"correctAnswer": "A school of fish",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-14",
+		"game": "Banjo-Kazooie",
+		"question": "Mumbo's Mountain is a thrilla, what's the name of the gorilla?",
+		"answers": [
+			"Conga",
+			"Wonga",
+			"Bonga"
+		],
+		"correctAnswer": "Conga",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-15",
+		"game": "Banjo-Kazooie",
+		"question": "Mumbo's Mountain, Bottles is there, which move was learned, you stupid pair?",
+		"answers": [
+			"Talon Trot",
+			"Shock Jump",
+			"Wonderwing Invulnerability"
+		],
+		"correctAnswer": "Talon Trot",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-16",
+		"game": "Banjo-Kazooie",
+		"question": "Mumbo's Mountain is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"1",
+			"2",
+			"3"
+		],
+		"correctAnswer": "1",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-17",
+		"game": "Banjo-Kazooie",
+		"question": "On Mumbo's Mountain, it's not dull, what's in the eye of Mumbo's Skull?",
+		"answers": [
+			"Something Else",
+			"Musical Notes",
+			"Mumbo Token"
+		],
+		"correctAnswer": "Something Else",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-18",
+		"game": "Banjo-Kazooie",
+		"question": "On Mumbo's Mountain, surrounded by sea, there's a Jinjo, what color is he?",
+		"answers": [
+			"Green",
+			"Blue",
+			"Black"
+		],
+		"correctAnswer": "Blue",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-19",
+		"game": "Banjo-Kazooie",
+		"question": "On Mumbo's Mountain, they look flash, how many huts were there to smash?",
+		"answers": [
+			"6",
+			"5",
+			"8"
+		],
+		"correctAnswer": "6",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-20",
+		"game": "Banjo-Kazooie",
+		"question": "There's a tower in which they hide, on Mumbo's Mountain, what's inside?",
+		"answers": [
+			"Fatty the Bat",
+			"Ticker the Termite",
+			"Bongo the Bee"
+		],
+		"correctAnswer": "Ticker the Termite",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-21",
+		"game": "Banjo-Kazooie",
+		"question": "In Mumbo's Mountain, the shaman's dumb, what useless creature do you become?",
+		"answers": [
+			"A termite",
+			"A squirrel",
+			"A snail"
+		],
+		"correctAnswer": "A termite",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-22",
+		"game": "Banjo-Kazooie",
+		"question": "Mumbo's Mountain got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"3",
+			"7"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-23",
+		"game": "Banjo-Kazooie",
+		"question": "In Treasure Trove Cove, within this game, what is the leaking bucket's name?",
+		"answers": [
+			"Holey",
+			"Leaky",
+			"Mr.Sieve"
+		],
+		"correctAnswer": "Leaky",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-24",
+		"game": "Banjo-Kazooie",
+		"question": "In Treasure Trove Cove you need quick legs, which of my nasties ate your eggs?",
+		"answers": [
+			"Lockup the Treasure Chest",
+			"Snippet the Crab",
+			"Yum-Yum the Clamp"
+		],
+		"correctAnswer": "Yum-Yum the Clamp",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-25",
+		"game": "Banjo-Kazooie",
+		"question": "Jinjos are a crafty lot, on Treasure Trove Cove, where are they not?",
+		"answers": [
+			"Inside a giant treasure chest",
+			"Under the pier at the start",
+			"On top of a tree"
+		],
+		"correctAnswer": "Inside a giant treasure chest",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-26",
+		"game": "Banjo-Kazooie",
+		"question": "My hungry shark will end your game, on Treasure Trove Cove, what's his name?",
+		"answers": [
+			"Slacker",
+			"Snacker",
+			"Stacker"
+		],
+		"correctAnswer": "Snacker",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-27",
+		"game": "Banjo-Kazooie",
+		"question": "Of these items on the ground, on Treasure Trove Cove, which was first found?",
+		"answers": [
+			"Gold Feathers",
+			"Feather Dusters",
+			"Red Feathers"
+		],
+		"correctAnswer": "Red Feathers",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-28",
+		"game": "Banjo-Kazooie",
+		"question": "On Treasure Trove Cove, there is a boat, what's its name, it doesn't float?",
+		"answers": [
+			"The Salty Hippo",
+			"The Sweaty Rhino",
+			"The Wobbly Whale"
+		],
+		"correctAnswer": "The Salty Hippo",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-29",
+		"game": "Banjo-Kazooie",
+		"question": "Treasure Trove's got Cap'n Blubber, what's wrong with that sobbing lubber?",
+		"answers": [
+			"He'd lost his gold",
+			"He wanted a drink",
+			"He couldn't remember his name"
+		],
+		"correctAnswer": "He'd lost his gold",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-30",
+		"game": "Banjo-Kazooie",
+		"question": "Treasure Trove Cove's got a treasure hunt, how many X's, you little runt?",
+		"answers": [
+			"More",
+			"6",
+			"5"
+		],
+		"correctAnswer": "6",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-31",
+		"game": "Banjo-Kazooie",
+		"question": "Treasure Trove Cove's Sandcastle floor, is missing a letter, guess once more?",
+		"answers": [
+			"X",
+			"None of them",
+			"Q"
+		],
+		"correctAnswer": "Q",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-32",
+		"game": "Banjo-Kazooie",
+		"question": "Treasure Trove Cove had a feature, what was the giant armored creature?",
+		"answers": [
+			"A giant hermit Crab",
+			"A mighty tank",
+			"A huge metal whale"
+		],
+		"correctAnswer": "A giant hermit Crab",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-33",
+		"game": "Banjo-Kazooie",
+		"question": "Treasure Trove Cove is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"1",
+			"2",
+			"3"
+		],
+		"correctAnswer": "2",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-34",
+		"game": "Banjo-Kazooie",
+		"question": "Treasure Trove Cove, Bottles is there, which move was learned, you stupid pair?",
+		"answers": [
+			"Talon Trot",
+			"Shock Jump",
+			"Wonderwing Invulnerability"
+		],
+		"correctAnswer": "Shock Jump",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-35",
+		"game": "Banjo-Kazooie",
+		"question": "Treasure Trove Cove's got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"2",
+			"7"
+		],
+		"correctAnswer": "2",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-36",
+		"game": "Banjo-Kazooie",
+		"question": "In Clanker's Cavern it's a pain, what's attached to Clanker's chain?",
+		"answers": [
+			"A Huge Boulder",
+			"A Colossal Cauldron",
+			"A Massive Anvil"
+		],
+		"correctAnswer": "A Massive Anvil",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-37",
+		"game": "Banjo-Kazooie",
+		"question": "Inside Clanker spinning fast, what was tough for you to get past?",
+		"answers": [
+			"Rotating merry-go-round",
+			"Rotating sawblades",
+			"Rotating bones"
+		],
+		"correctAnswer": "Rotating sawblades",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-38",
+		"game": "Banjo-Kazooie",
+		"question": "Clanker's Cavern whale needed air, what did you swim through way down there?",
+		"answers": [
+			"A series of hoops",
+			"A large key",
+			"The sound barrier"
+		],
+		"correctAnswer": "A large key",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-39",
+		"game": "Banjo-Kazooie",
+		"question": "Clanker's Cavern smells real stale, how many ways to get into the whale?",
+		"answers": [
+			"More than 4",
+			"6",
+			"Less than 5"
+		],
+		"correctAnswer": "More than 4",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-40",
+		"game": "Banjo-Kazooie",
+		"question": "Clanker's Cavern really stinks, his massive chain, how many links?",
+		"answers": [
+			"10",
+			"8",
+			"6"
+		],
+		"correctAnswer": "8",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-41",
+		"game": "Banjo-Kazooie",
+		"question": "Clanker the whale is stuck in goo, in Clanker's Cavern, what does he do?",
+		"answers": [
+			"Tour Guide",
+			"Massive dishwasher",
+			"Garbage grinder"
+		],
+		"correctAnswer": "Garbage grinder",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-42",
+		"game": "Banjo-Kazooie",
+		"question": "If you know this, please don't shout, in Clanker's Cavern the odd one out?",
+		"answers": [
+			"Bolt",
+			"Anvil",
+			"Hammer"
+		],
+		"correctAnswer": "Hammer",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-43",
+		"game": "Banjo-Kazooie",
+		"question": "The whale's blowhole an object sat, in Clanker's Cavern, what was that?",
+		"answers": [
+			"A giant bolt",
+			"A large crab",
+			"A big bubble"
+		],
+		"correctAnswer": "A giant bolt",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-44",
+		"game": "Banjo-Kazooie",
+		"question": "The whale's stomach is pretty grim, through how many hoops did you swim?",
+		"answers": [
+			"7",
+			"8",
+			"Less than 7"
+		],
+		"correctAnswer": "8",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-45",
+		"game": "Banjo-Kazooie",
+		"question": "A bubble fish that's really tame, in Clanker's Cavern what's his name?",
+		"answers": [
+			"Gloop",
+			"Sloop",
+			"Bloop"
+		],
+		"correctAnswer": "Gloop",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-46",
+		"game": "Banjo-Kazooie",
+		"question": "Clanker's Cavern is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"5",
+			"2",
+			"3"
+		],
+		"correctAnswer": "5",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-47",
+		"game": "Banjo-Kazooie",
+		"question": "Clanker's Cavern, Bottles is there, which move was learned, you stupid pair?",
+		"answers": [
+			"Talon Trot",
+			"Shock Jump",
+			"Wonderwing Invulnerability"
+		],
+		"correctAnswer": "Wonderwing Invulnerability",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-48",
+		"game": "Banjo-Kazooie",
+		"question": "Clanker's Cavern got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"1",
+			"7"
+		],
+		"correctAnswer": "1",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-49",
+		"game": "Banjo-Kazooie",
+		"question": "In Bubblegloop Swamp, there's no doubt, which of these is the odd one out?",
+		"answers": [
+			"Red Frog",
+			"Yellow Frog",
+			"Green Frog"
+		],
+		"correctAnswer": "Green Frog",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-50",
+		"game": "Banjo-Kazooie",
+		"question": "The crocodiles in Bubblegloop Swamp, give me the names of what they chomp?",
+		"answers": [
+			"YumYums and BumBums",
+			"Bumblies and Dumblies",
+			"Yumblies and Gumblies"
+		],
+		"correctAnswer": "Yumblies and Gumblies",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-51",
+		"game": "Banjo-Kazooie",
+		"question": "In Bubblegloop Swamp, tell me now, which fact's made up by this old cow?",
+		"answers": [
+			"There are 2 different colored frogs",
+			"Bottles teaches you 2, new moves",
+			"It features 2 crocodiles"
+		],
+		"correctAnswer": "Bottles teaches you 2, new moves",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-52",
+		"game": "Banjo-Kazooie",
+		"question": "In Bubblegloop Swamp's marshy mound, what thing's highest above the ground?",
+		"answers": [
+			"A muddy turtle",
+			"A turtle",
+			"A mud hut"
+		],
+		"correctAnswer": "A mud hut",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-53",
+		"game": "Banjo-Kazooie",
+		"question": "Bubblegloop Swamp will test your mind, how many turtles did you find?",
+		"answers": [
+			"8",
+			"6",
+			"7"
+		],
+		"correctAnswer": "8",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-54",
+		"game": "Banjo-Kazooie",
+		"question": "Bubblegloop's turtle open wide, what did you hit to get inside?",
+		"answers": [
+			"His butt",
+			"His feet",
+			"His head"
+		],
+		"correctAnswer": "His feet",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-55",
+		"game": "Banjo-Kazooie",
+		"question": "Bubblegloop Swamp hides a treat, what in the water chomps your feet?",
+		"answers": [
+			"Electric toasters",
+			"Piranha fish",
+			"Electric Eels"
+		],
+		"correctAnswer": "Piranha fish",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-56",
+		"game": "Banjo-Kazooie",
+		"question": "Bubblegloop turtle choir is swelling, but what's on the back of each shelling?",
+		"answers": [
+			"A bigger turtle",
+			"A musical note",
+			"A target"
+		],
+		"correctAnswer": "A musical note",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-57",
+		"game": "Banjo-Kazooie",
+		"question": "Inside Bubblegloop's giant egg, what's not inside you needn't beg?",
+		"answers": [
+			"An extra life",
+			"A jigsaw piece",
+			"A smaller egg"
+		],
+		"correctAnswer": "An extra life",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-58",
+		"game": "Banjo-Kazooie",
+		"question": "Tell me now or your life I'll chomp, the frogs name in Bubblegloop Swamp?",
+		"answers": [
+			"Flibbits",
+			"Stickups",
+			"Stikkits"
+		],
+		"correctAnswer": "Flibbits",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-59",
+		"game": "Banjo-Kazooie",
+		"question": "In Bubblegloop Swamp, the shaman's dumb, what useless creature do you become?",
+		"answers": [
+			"A crocodile",
+			"A squirrel",
+			"A snail"
+		],
+		"correctAnswer": "A crocodile",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-60",
+		"game": "Banjo-Kazooie",
+		"question": "Bubblegloop Swamp is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"7",
+			"2",
+			"3"
+		],
+		"correctAnswer": "7",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-61",
+		"game": "Banjo-Kazooie",
+		"question": "Bubblegloop Swamp, Bottles is there, which move was learned, you stupid pair?",
+		"answers": [
+			"Wading Boots",
+			"Talon Trot",
+			"Wonderwing Invulnerability"
+		],
+		"correctAnswer": "Wading Boots",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-62",
+		"game": "Banjo-Kazooie",
+		"question": "Bubblegloop Swamp's got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"1",
+			"7"
+		],
+		"correctAnswer": "1",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-63",
+		"game": "Banjo-Kazooie",
+		"question": "Here's 3 facts on Freezeezy Peak, the one that's true is what you seek?",
+		"answers": [
+			"It features 3 bears",
+			"5 giant ice cubes live there",
+			"There are 5 snowmen"
+		],
+		"correctAnswer": "It features 3 bears",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-64",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy's slalom course is crass, through how many gates do you pass?",
+		"answers": [
+			"38",
+			"28",
+			"48"
+		],
+		"correctAnswer": "38",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-65",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy Peak is full of snow, but which of these isn't on show?",
+		"answers": [
+			"A pathetic polar bear",
+			"A wobbly walrus",
+			"A slippery seal"
+		],
+		"correctAnswer": "A slippery seal",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-66",
+		"game": "Banjo-Kazooie",
+		"question": "On Freezeezy Peak you have been, but which of these can't be seen?",
+		"answers": [
+			"Christmas Tree",
+			"Christmas Pudding",
+			"Christmas Presents"
+		],
+		"correctAnswer": "Christmas Pudding",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-67",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy Snowman's Giant scarf, what are its colors that make me barf?",
+		"answers": [
+			"Yellow and red",
+			"Green and grey",
+			"Orange and red"
+		],
+		"correctAnswer": "Yellow and red",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-68",
+		"game": "Banjo-Kazooie",
+		"question": "Boggy Bear is Freezeezy's clot, how many Jigsaws has he got?",
+		"answers": [
+			"3",
+			"2",
+			"4"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-69",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy's igloo isn't square, how many bears can fit in there?",
+		"answers": [
+			"5",
+			"4",
+			"3"
+		],
+		"correctAnswer": "5",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-70",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy Peak is rather cold, but what does the huge snowman hold?",
+		"answers": [
+			"A broom",
+			"A Game Boy",
+			"A shovel"
+		],
+		"correctAnswer": "A broom",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-71",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy bears are rather sad, what can you find to make them glad?",
+		"answers": [
+			"Presents",
+			"Wolly hats",
+			"Wolly mammoths"
+		],
+		"correctAnswer": "Presents",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-72",
+		"game": "Banjo-Kazooie",
+		"question": "The walrus on Freezeezy Peak, what's his name that I seek?",
+		"answers": [
+			"Wazza",
+			"Gazza",
+			"Wozza"
+		],
+		"correctAnswer": "Wozza",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-73",
+		"game": "Banjo-Kazooie",
+		"question": "In Freezeezy Peak, the shaman's dumb, what useless creature do you become?",
+		"answers": [
+			"A walrus",
+			"A squirrel",
+			"A snail"
+		],
+		"correctAnswer": "A walrus",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-74",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy Peak is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"8",
+			"2",
+			"3"
+		],
+		"correctAnswer": "8",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-75",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy Peak, Bottles is there, which move was learned, you stupid pair?",
+		"answers": [
+			"Beak Bomb",
+			"Shock Jump",
+			"Wonderwing Invulnerability"
+		],
+		"correctAnswer": "Beak Bomb",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-76",
+		"game": "Banjo-Kazooie",
+		"question": "Freezeezy Peak's got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"1",
+			"7"
+		],
+		"correctAnswer": "1",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-77",
+		"game": "Banjo-Kazooie",
+		"question": "In a pyramid, some tiles you match, who's not included in this batch?",
+		"answers": [
+			"Jinjo",
+			"Gruntilda",
+			"Mumbo Jumbo"
+		],
+		"correctAnswer": "Gruntilda",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-78",
+		"game": "Banjo-Kazooie",
+		"question": "Gobi's Valley had many a trick, how many pyramids, take your pick?",
+		"answers": [
+			"3",
+			"4",
+			"5"
+		],
+		"correctAnswer": "4",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-79",
+		"game": "Banjo-Kazooie",
+		"question": "An easy one or maybe a jinx, how many carpets in Gobi's Sphinx?",
+		"answers": [
+			"6",
+			"4",
+			"5"
+		],
+		"correctAnswer": "5",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-80",
+		"game": "Banjo-Kazooie",
+		"question": "In Gobi's Valley there's a tree, on its head what can you see?",
+		"answers": [
+			"A hat",
+			"A leafy wig",
+			"A pair of glasses"
+		],
+		"correctAnswer": "A hat",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-81",
+		"game": "Banjo-Kazooie",
+		"question": "Above the sand you see it glide, in Gobi's Valley what's the ride?",
+		"answers": [
+			"A magic carpet",
+			"A magic genie",
+			"A magic taxi cab"
+		],
+		"correctAnswer": "A magic carpet",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-82",
+		"game": "Banjo-Kazooie",
+		"question": "From Gobi's Pyramid it spills, what empties out, the moat it fills?",
+		"answers": [
+			"A hoard of mummies",
+			"Sand",
+			"Water"
+		],
+		"correctAnswer": "Water",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-83",
+		"game": "Banjo-Kazooie",
+		"question": "Gobi's cactus conceals a prize, tell me what if you think you're wise?",
+		"answers": [
+			"An extra honeycomb piece",
+			"A piece of sponge",
+			"A jigsaw piece"
+		],
+		"correctAnswer": "An extra honeycomb piece",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-84",
+		"game": "Banjo-Kazooie",
+		"question": "Gobi's Camel on vacation, what's he got at his 3rd location?",
+		"answers": [
+			"Nothing",
+			"A jigsaw",
+			"An extra honeycomb piece"
+		],
+		"correctAnswer": "An extra honeycomb piece",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-85",
+		"game": "Banjo-Kazooie",
+		"question": "The charmer helps you on your way, in his pyramid what did you pay?",
+		"answers": [
+			"Some blue eggs",
+			"Some gold feathers",
+			"Some gold bullion"
+		],
+		"correctAnswer": "Some blue eggs",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-86",
+		"game": "Banjo-Kazooie",
+		"question": "Gobi's Valley is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"9",
+			"2",
+			"3"
+		],
+		"correctAnswer": "9",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-87",
+		"game": "Banjo-Kazooie",
+		"question": "Gobi's Valley, Bottles is there, which move was learned, you stupid pair?",
+		"answers": [
+			"Running Shoes",
+			"Shock Jump",
+			"Wonderwing Invulnerability"
+		],
+		"correctAnswer": "Running Shoes",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-88",
+		"game": "Banjo-Kazooie",
+		"question": "In Gobi's Valley lurks a hand, who hides a Jiggy in the sand?",
+		"answers": [
+			"Robba the Mummy Hand",
+			"Grabba the Mummy Hand",
+			"Dabba the Daddy Hand"
+		],
+		"correctAnswer": "Grabba the Mummy Hand",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-89",
+		"game": "Banjo-Kazooie",
+		"question": "Gobi's Valley got my face, how many molehills are in this place?",
+		"answers": [
+			"9",
+			"1",
+			"7"
+		],
+		"correctAnswer": "1",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-90",
+		"game": "Banjo-Kazooie",
+		"question": "The haunted mansion in my ground, how many ways in could be found?",
+		"answers": [
+			"9",
+			"8",
+			"7"
+		],
+		"correctAnswer": "9",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-91",
+		"game": "Banjo-Kazooie",
+		"question": "Playing my music is his game, what's the church ghost hand's name?",
+		"answers": [
+			"Strausand",
+			"Bachand",
+			"Motzand"
+		],
+		"correctAnswer": "Motzand",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-92",
+		"game": "Banjo-Kazooie",
+		"question": "Mad Monster Mansion is real hard, but what's not found in the graveyard?",
+		"answers": [
+			"Gravestones",
+			"Ghosts",
+			"Flowers"
+		],
+		"correctAnswer": "Ghosts",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-93",
+		"game": "Banjo-Kazooie",
+		"question": "One doesn't exist, furry twit, in Mad Monster Mansion, which is it?",
+		"answers": [
+			"Bathroom",
+			"Cellar",
+			"Kitchen"
+		],
+		"correctAnswer": "Kitchen",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-94",
+		"game": "Banjo-Kazooie",
+		"question": "A ghostly hand that has a sway, in the church what did he play?",
+		"answers": [
+			"An electric guitar",
+			"A piano",
+			"An organ"
+		],
+		"correctAnswer": "An organ",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-95",
+		"game": "Banjo-Kazooie",
+		"question": "In Monster Mansion you can creep, but what wakes the ghost from his sleep?",
+		"answers": [
+			"Banjo treads on the creaky floorboards",
+			"Banjo sets off his alarm clock",
+			"Banjo hits him with plank of wood"
+		],
+		"correctAnswer": "Banjo treads on the creaky floorboards",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-96",
+		"game": "Banjo-Kazooie",
+		"question": "Mansion cellar barrels are round, what on the front of them was found?",
+		"answers": [
+			"The words: Get lost Banjo",
+			"The words: Fragile",
+			"The numbers: 1881"
+		],
+		"correctAnswer": "The numbers: 1881",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-97",
+		"game": "Banjo-Kazooie",
+		"question": "Mad Monster Mansion's graveyard pots, what appeared from them, there were lots?",
+		"answers": [
+			"A bunch of bananas",
+			"A bunch of flowers",
+			"A bunch of feathers"
+		],
+		"correctAnswer": "A bunch of flowers",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-98",
+		"game": "Banjo-Kazooie",
+		"question": "Part of monster mansions race, what's the time on the church clocks face?",
+		"answers": [
+			"Midday",
+			"Nothing its hands has fallen off",
+			"Midnight"
+		],
+		"correctAnswer": "Nothing its hands has fallen off",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-99",
+		"game": "Banjo-Kazooie",
+		"question": "Monster mansion gives you a scare, what in the cellar isn't there?",
+		"answers": [
+			"Red Feathers",
+			"Jinjo",
+			"Jigsaw piece"
+		],
+		"correctAnswer": "Red Feathers",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-100",
+		"game": "Banjo-Kazooie",
+		"question": "In Mad Monster Mansion, the shaman's dumb, what useless creature do you become?",
+		"answers": [
+			"A pumpkin",
+			"A squirrel",
+			"A snail"
+		],
+		"correctAnswer": "A pumpkin",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-101",
+		"game": "Banjo-Kazooie",
+		"question": "Mad Monster Mansion is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"10",
+			"2",
+			"3"
+		],
+		"correctAnswer": "10",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-102",
+		"game": "Banjo-Kazooie",
+		"question": "The boxes in the hold of Rusty Bucket Bay, how many to break would you say?",
+		"answers": [
+			"9",
+			"15",
+			"11"
+		],
+		"correctAnswer": "15",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-103",
+		"game": "Banjo-Kazooie",
+		"question": "Here's 3 facts about Rusty Bay, pick the one that's true today?",
+		"answers": [
+			"The Engine Room has 4 cogs",
+			"There are 4 lifeboats",
+			"The ship has 3 funnels"
+		],
+		"correctAnswer": "There are 4 lifeboats",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-104",
+		"game": "Banjo-Kazooie",
+		"question": "Get this wrong you little toad, Rusty Bay's whistles, what's the code?",
+		"answers": [
+			"213-111",
+			"312-111",
+			"321-123"
+		],
+		"correctAnswer": "312-111",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-105",
+		"game": "Banjo-Kazooie",
+		"question": "In Rusty Bay you have been, but what on the wall isn't seen?",
+		"answers": [
+			"Toll 8",
+			"Toll 7",
+			"Toll 6"
+		],
+		"correctAnswer": "Toll 7",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-106",
+		"game": "Banjo-Kazooie",
+		"question": "Captain's cabin in Rusty Bay, what's on the bed duvet, I say?",
+		"answers": [
+			"Flowers",
+			"Anchors",
+			"Propellers"
+		],
+		"correctAnswer": "Anchors",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-107",
+		"game": "Banjo-Kazooie",
+		"question": "In Rusty Bay, you act the clown, which of these can't slow you down?",
+		"answers": [
+			"The spinning fan blades",
+			"The rotating propellers",
+			"The turning cogs"
+		],
+		"correctAnswer": "The turning cogs",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-108",
+		"game": "Banjo-Kazooie",
+		"question": "Rusty Bay's crane hangs over the side, it holds a box but what's inside?",
+		"answers": [
+			"3 Extra Lives",
+			"Grunty's expensive new Hi-Fi",
+			"TNT"
+		],
+		"correctAnswer": "TNT",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-109",
+		"game": "Banjo-Kazooie",
+		"question": "The Rusty Bucket is a tanker, what's stuck underneath its anchor?",
+		"answers": [
+			"A dumb dolphin",
+			"A silly seahorse",
+			"A clueless crab"
+		],
+		"correctAnswer": "A dumb dolphin",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-110",
+		"game": "Banjo-Kazooie",
+		"question": "This run of luck will have you stop, big ship's 3rd funnel, what's on top?",
+		"answers": [
+			"A mumbo token",
+			"A jigsaw piece",
+			"There is no 3rd funnel"
+		],
+		"correctAnswer": "There is no 3rd funnel",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-111",
+		"game": "Banjo-Kazooie",
+		"question": "The galley fridge in Rusty Bay, Tell me what on the shelves lay?",
+		"answers": [
+			"Kazooie Eggs",
+			"Grunty's high fat spread",
+			"Red Feathers"
+		],
+		"correctAnswer": "Kazooie Eggs",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-112",
+		"game": "Banjo-Kazooie",
+		"question": "Rusty Bucket Bay is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"12",
+			"2",
+			"3"
+		],
+		"correctAnswer": "12",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-113",
+		"game": "Banjo-Kazooie",
+		"question": "In Click Clock Wood I've no doubt, in which season is there a drought?",
+		"answers": [
+			"Autumn",
+			"Winter",
+			"Summer"
+		],
+		"correctAnswer": "Summer",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-114",
+		"game": "Banjo-Kazooie",
+		"question": "In Click Clock Wood the eagle's lame, can you recall the stupid bird's name?",
+		"answers": [
+			"Eyrie",
+			"Beerie",
+			"Goldie"
+		],
+		"correctAnswer": "Eyrie",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-115",
+		"game": "Banjo-Kazooie",
+		"question": "Click Clock Wood's winter is dull, what's Mumbo doing in his skull?",
+		"answers": [
+			"Building a snowman",
+			"Warming himself by the fire",
+			"He's not even there"
+		],
+		"correctAnswer": "He's not even there",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-116",
+		"game": "Banjo-Kazooie",
+		"question": "Click Clock's beaver is really dumb, what's the problem that makes him glum?",
+		"answers": [
+			"He can't get in his house",
+			"His head has fallen off",
+			"He's got nothing to eat"
+		],
+		"correctAnswer": "He can't get in his house",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-117",
+		"game": "Banjo-Kazooie",
+		"question": "In Click Clock Wood a big oak grew, which of these is the one that's true?",
+		"answers": [
+			"The leaves are largest in summer",
+			"The squirrel is outside in winter",
+			"The grass is highest in autumn"
+		],
+		"correctAnswer": "The leaves are largest in summer",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-118",
+		"game": "Banjo-Kazooie",
+		"question": "In Click Clock Wood, the shaman's dumb, what useless creature do you become?",
+		"answers": [
+			"A bumble bee",
+			"A squirrel",
+			"A snail"
+		],
+		"correctAnswer": "A bumble bee",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-119",
+		"game": "Banjo-Kazooie",
+		"question": "In the Wood for the plant to grow, what I'm the ground must you sow?",
+		"answers": [
+			"A seed",
+			"An egg",
+			"A bomb"
+		],
+		"correctAnswer": "An egg",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-120",
+		"game": "Banjo-Kazooie",
+		"question": "In Click Clock Wood, he's the king, what's the squirrel doing in the spring?",
+		"answers": [
+			"Sleeping in his bed",
+			"Looking for the beaver",
+			"Eating his nuts"
+		],
+		"correctAnswer": "Eating his nuts",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-121",
+		"game": "Banjo-Kazooie",
+		"question": "The Click Clock eagle that you meet, how many autumn worms will he eat?",
+		"answers": [
+			"5",
+			"25",
+			"10"
+		],
+		"correctAnswer": "10",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-122",
+		"game": "Banjo-Kazooie",
+		"question": "The giant plant in Click Clock Wood, how does it get water for its bud?",
+		"answers": [
+			"From a giant watering can",
+			"From a camel",
+			"From Kazooie's special water eggs"
+		],
+		"correctAnswer": "From a camel",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-123",
+		"game": "Banjo-Kazooie",
+		"question": "Click Clock Wood's summer is dull, what's Mumbo doing in his skull?",
+		"answers": [
+			"Building a Sandcastle",
+			"Swimming",
+			"Tanning"
+		],
+		"correctAnswer": "Tanning",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-124",
+		"game": "Banjo-Kazooie",
+		"question": "Click Clock Wood's autumn is dull, what's Mumbo doing in his skull?",
+		"answers": [
+			"Studying magic",
+			"Trick or Treating",
+			"Raking leaves"
+		],
+		"correctAnswer": "Raking leaves",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-125",
+		"game": "Banjo-Kazooie",
+		"question": "The Click Clock eagle that you meet, how many summer worms will he eat?",
+		"answers": [
+			"5",
+			"25",
+			"10"
+		],
+		"correctAnswer": "5",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-126",
+		"game": "Banjo-Kazooie",
+		"question": "Click Clock Wood is easy for sure, how many Jigsaws open its door?",
+		"answers": [
+			"15",
+			"2",
+			"3"
+		],
+		"correctAnswer": "15",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-127",
+		"game": "Banjo-Kazooie",
+		"question": "You can't win, I've been assured, how many squares are on this board?",
+		"answers": [
+			"113",
+			"94",
+			"78"
+		],
+		"correctAnswer": "94",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-128",
+		"game": "Banjo-Kazooie",
+		"question": "At Mumbo's Skull you made a stop, how many feathers were on top?",
+		"answers": [
+			"4",
+			"3",
+			"2"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-129",
+		"game": "Banjo-Kazooie",
+		"question": "Get this wrong, make a mistake, which color Jinjo is a fake?",
+		"answers": [
+			"Green",
+			"Yellow",
+			"Brown"
+		],
+		"correctAnswer": "Brown",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-130",
+		"game": "Banjo-Kazooie",
+		"question": "She will soon be fat and lame, what is your little sister's name?",
+		"answers": [
+			"Tooty",
+			"Looty",
+			"Booty"
+		],
+		"correctAnswer": "Tooty",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-131",
+		"game": "Banjo-Kazooie",
+		"question": "When your air meter's on the screen, how many segments can be seen?",
+		"answers": [
+			"7",
+			"6",
+			"5"
+		],
+		"correctAnswer": "6",
+		"questionType": "general"
+	},
+	{
+		"id": "BK-132",
+		"game": "Banjo-Kazooie",
+		"question": "Your moves are slow, style they lack, what's the name of your jump attack?",
+		"answers": [
+			"Rat-a-tat Rap",
+			"Bill-a-bong Beak",
+			"Pik-a-pok Peck"
+		],
+		"correctAnswer": "Rat-a-tat Rap",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-0",
+		"game": "Banjo-Tooie",
+		"question": "How many letters are there in the name \"Banjo-Tooie\"?",
+		"answers": [
+			"11",
+			"More than 9",
+			"Less than 10"
+		],
+		"correctAnswer": "More than 9",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-1",
+		"game": "Banjo-Tooie",
+		"question": "How many different characters were involved in the opening story sequence?",
+		"answers": [
+			"6",
+			"7",
+			"8"
+		],
+		"correctAnswer": "8",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-2",
+		"game": "Banjo-Tooie",
+		"question": "How long did Gruntilda spend in her grave?",
+		"answers": [
+			"2 years",
+			"1 year, 6 months and 23 days",
+			"3 years"
+		],
+		"correctAnswer": "2 years",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-3",
+		"game": "Banjo-Tooie",
+		"question": "Which of these is Bottles' kid?",
+		"answers": [
+			"Goggles",
+			"Tizers",
+			"Biggles"
+		],
+		"correctAnswer": "Goggles",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-4",
+		"game": "Banjo-Tooie",
+		"question": "What color are Banjo's shorts?",
+		"answers": [
+			"Red",
+			"Blue",
+			"Yellow"
+		],
+		"correctAnswer": "Yellow",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-5",
+		"game": "Banjo-Tooie",
+		"question": "What is the difference between Colosseum Kickball compared to Mayahem Kickball?",
+		"answers": [
+			"There were more opponents",
+			"You only played two games",
+			"Whoever scored the least won"
+		],
+		"correctAnswer": "Whoever scored the least won",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-6",
+		"game": "Banjo-Tooie",
+		"question": "What color are the normal blue eggs?",
+		"answers": [
+			"White",
+			"Blue",
+			"Red"
+		],
+		"correctAnswer": "Blue",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-7",
+		"game": "Banjo-Tooie",
+		"question": "What do the Jinjos say when they are rescued?",
+		"answers": [
+			"Jinjo!",
+			"I'm free!",
+			"Cheers!"
+		],
+		"correctAnswer": "Jinjo!",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-8",
+		"game": "Banjo-Tooie",
+		"question": "What color is Mumbo's feeble energy staff attack?",
+		"answers": [
+			"Yellow",
+			"White",
+			"Pink"
+		],
+		"correctAnswer": "Pink",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-9",
+		"game": "Banjo-Tooie",
+		"question": "Which of the Banjo-only moves is activated by holding Z and pressing C-up?",
+		"answers": [
+			"Sack Pack",
+			"Snack Pack",
+			"Shack Pack"
+		],
+		"correctAnswer": "Sack Pack",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-10",
+		"game": "Banjo-Tooie",
+		"question": "Which of the Banjo-only moves is activated by holding Z and pressing C-right?",
+		"answers": [
+			"Pack Whack",
+			"Shack Pack",
+			"Snooze Pack"
+		],
+		"correctAnswer": "Snooze Pack",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-11",
+		"game": "Banjo-Tooie",
+		"question": "What would Banjo do if you pressed A?",
+		"answers": [
+			"Crouch (Press Z)",
+			"Jump",
+			"Attack (Press B)"
+		],
+		"correctAnswer": "Jump",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-12",
+		"game": "Banjo-Tooie",
+		"question": "What was the first game that Banjo appeared in?",
+		"answers": [
+			"Diddy Kong Racing (Released in 1997)",
+			"Super Banjo Land 64 (There's no such game)",
+			"Banjo-Kazooie (Released  in 1998)"
+		],
+		"correctAnswer": "Diddy Kong Racing (Released in 1997)",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-13",
+		"game": "Banjo-Tooie",
+		"question": "What can Kazooie do when she is on her own that she can't do when Banjo is with her?",
+		"answers": [
+			"Wear Claw Clamber Boots",
+			"Fly",
+			"Hatch eggs"
+		],
+		"correctAnswer": "Hatch eggs",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-14",
+		"game": "Banjo-Tooie",
+		"question": "Which of the following worlds does not have a train station?",
+		"answers": [
+			"Glitter Gulch Mine",
+			"Jolly Roger's Lagoon",
+			"Terrydactyland"
+		],
+		"correctAnswer": "Jolly Roger's Lagoon",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-15",
+		"game": "Banjo-Tooie",
+		"question": "Which of these worlds has the most letters in its name?",
+		"answers": [
+			"Mayahem Temple",
+			"Terrydactyland",
+			"Hailfire Peaks"
+		],
+		"correctAnswer": "Terrydactyland",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-16",
+		"game": "Banjo-Tooie",
+		"question": "Time for a nasty one - what number question is this on my list?",
+		"answers": [
+			"73",
+			"166",
+			"228"
+		],
+		"correctAnswer": "228",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-17",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of a quiz I haven't hosted?",
+		"answers": [
+			"Tower of Tragedy",
+			"Grunty's Furnace Fun",
+			"Beat the Bear"
+		],
+		"correctAnswer": "Beat the Bear",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-18",
+		"game": "Banjo-Tooie",
+		"question": "Who is my lovely thin sister?",
+		"answers": [
+			"Mingella",
+			"Mungella",
+			"Makky"
+		],
+		"correctAnswer": "Mingella",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-19",
+		"game": "Banjo-Tooie",
+		"question": "Who is my rather large sister?",
+		"answers": [
+			"Gutbuckita",
+			"Blobbelda",
+			"Lardella"
+		],
+		"correctAnswer": "Blobbelda",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-20",
+		"game": "Banjo-Tooie",
+		"question": "Which color Jinjo does not appear in this game?",
+		"answers": [
+			"Grey (They were killed by the Hag 1)",
+			"White",
+			"Black"
+		],
+		"correctAnswer": "Grey (They were killed by the Hag 1)",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-21",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the Indian who changes Banjo into other characters?",
+		"answers": [
+			"Boobly Doobly",
+			"Wocka Nocka",
+			"Humba Wumba"
+		],
+		"correctAnswer": "Humba Wumba",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-22",
+		"game": "Banjo-Tooie",
+		"question": "What does Humba Wumba the Indian live in?",
+		"answers": [
+			"A cardboard box",
+			"A tent",
+			"A skull"
+		],
+		"correctAnswer": "A tent",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-23",
+		"game": "Banjo-Tooie",
+		"question": "What does Mumbo Jumbo the shaman live in?",
+		"answers": [
+			"A magical castle",
+			"A tent",
+			"A skull"
+		],
+		"correctAnswer": "A skull",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-24",
+		"game": "Banjo-Tooie",
+		"question": "What spell can Mumbo not perform?",
+		"answers": [
+			"Earthquake",
+			"Heal",
+			"Rain Dance"
+		],
+		"correctAnswer": "Earthquake",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-25",
+		"game": "Banjo-Tooie",
+		"question": "Which Banjo-Kazooie world is not seen as a picture in Banjo-Tooie?",
+		"answers": [
+			"Gobi's Desert",
+			"Treasure Trove Cove (in Jolly Roger's Lagoon)",
+			"Freezeezy Peak (in Hailfire Peaks)"
+		],
+		"correctAnswer": "Gobi's Desert",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-26",
+		"game": "Banjo-Tooie",
+		"question": "Which potion does Klungo not drink before attacking you?",
+		"answers": [
+			"Enlarge",
+			"Invisibility",
+			"Speed"
+		],
+		"correctAnswer": "Speed",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-27",
+		"game": "Banjo-Tooie",
+		"question": "What shape is the TV in the game selection screen?",
+		"answers": [
+			"Honeycomb-shaped",
+			"Circular",
+			"Star-shaped"
+		],
+		"correctAnswer": "Honeycomb-shaped",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-28",
+		"game": "Banjo-Tooie",
+		"question": "What color are the Clockwork Kazooie eggs?",
+		"answers": [
+			"Red with yellow spots",
+			"Yellow with red spots",
+			"Blue with green spots"
+		],
+		"correctAnswer": "Red with yellow spots",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-29",
+		"game": "Banjo-Tooie",
+		"question": "What can't Humba Wumba change Banjo into?",
+		"answers": [
+			"A bee",
+			"A snowball",
+			"A crocodile"
+		],
+		"correctAnswer": "A crocodile",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-30",
+		"game": "Banjo-Tooie",
+		"question": "What hasn't Mumbo Jumbo got in his skull?",
+		"answers": [
+			"A chair",
+			"A hi-fi",
+			"Windows"
+		],
+		"correctAnswer": "A hi-fi",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-31",
+		"game": "Banjo-Tooie",
+		"question": "Who are the similar-looking archenemies of the Jinjos?",
+		"answers": [
+			"The Bumjos",
+			"The Minjos",
+			"The Dimbos"
+		],
+		"correctAnswer": "The Minjos",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-32",
+		"game": "Banjo-Tooie",
+		"question": "What has Cheato the spellbook lost?",
+		"answers": [
+			"His pages",
+			"His pager",
+			"His pageboy"
+		],
+		"correctAnswer": "His pages",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-33",
+		"game": "Banjo-Tooie",
+		"question": "How does Cheato the spell book help Banjo?",
+		"answers": [
+			"Awards cheats",
+			"Gives Mumbo spells",
+			"Provides refreshments"
+		],
+		"correctAnswer": "Awards cheats",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-34",
+		"game": "Banjo-Tooie",
+		"question": "How many egg nests are there in Heggy's Egg Shed?",
+		"answers": [
+			"5",
+			"1",
+			"3"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-35",
+		"game": "Banjo-Tooie",
+		"question": "Where does King Jingaling live?",
+		"answers": [
+			"In a shed",
+			"In a boat",
+			"In a throne room"
+		],
+		"correctAnswer": "In a throne room",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-36",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the Jinjos' king?",
+		"answers": [
+			"Jingaling",
+			"Dingaling",
+			"Singalong"
+		],
+		"correctAnswer": "Jingaling",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-37",
+		"game": "Banjo-Tooie",
+		"question": "How many times did Banjo defeat Klungo?",
+		"answers": [
+			"1",
+			"2",
+			"3"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-38",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the female bee who gives you extra energy?",
+		"answers": [
+			"Buzzy B",
+			"Bumble B",
+			"Honey B"
+		],
+		"correctAnswer": "Honey B",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-39",
+		"game": "Banjo-Tooie",
+		"question": "Who lives in Jinjo Village?",
+		"answers": [
+			"Master Jiggywiggy",
+			"Banjo",
+			"The Jinjos"
+		],
+		"correctAnswer": "The Jinjos",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-40",
+		"game": "Banjo-Tooie",
+		"question": "What is unusual about Master Jiggywiggy?",
+		"answers": [
+			"He's got no head",
+			"He's got a Jiggy for a head",
+			"He's got two heads"
+		],
+		"correctAnswer": "He's got a Jiggy for a head",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-41",
+		"game": "Banjo-Tooie",
+		"question": "What shape are the floor tiles in Jiggywiggy's temple?",
+		"answers": [
+			"Triangular",
+			"Jigsaw-shaped",
+			"There are no tiles"
+		],
+		"correctAnswer": "Jigsaw-shaped",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-42",
+		"game": "Banjo-Tooie",
+		"question": "What type of doll is Bottles' daughter playing with in Jinjo Village?",
+		"answers": [
+			"Joanna Dark",
+			"Banjo",
+			"Donkey Kong"
+		],
+		"correctAnswer": "Donkey Kong",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-43",
+		"game": "Banjo-Tooie",
+		"question": "What is Bottles' son playing with in Jinjo Village?",
+		"answers": [
+			"A plane",
+			"A Game Boy",
+			"A tiger"
+		],
+		"correctAnswer": "A plane",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-44",
+		"game": "Banjo-Tooie",
+		"question": "What is Mrs. Bottles' first name?",
+		"answers": [
+			"Betty",
+			"Milky",
+			"It was never mentioned"
+		],
+		"correctAnswer": "It was never mentioned",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-45",
+		"game": "Banjo-Tooie",
+		"question": "What can be found in the Isle O' Hags Quagmire area?",
+		"answers": [
+			"A railway bridge",
+			"A large dinosaur head (in the Wasteland)",
+			"A Mumbo Skull (on the Cliff Top)"
+		],
+		"correctAnswer": "A railway bridge",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-46",
+		"game": "Banjo-Tooie",
+		"question": "What color Jinjo house did the digger flatten in Jinjo Village?",
+		"answers": [
+			"Grey",
+			"Yellow",
+			"White"
+		],
+		"correctAnswer": "Grey",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-47",
+		"game": "Banjo-Tooie",
+		"question": "Who owns the sacred temple where the Jiggy games are played?",
+		"answers": [
+			"Jiggywiggy",
+			"King Jingaling",
+			"Master Jigjag"
+		],
+		"correctAnswer": "Jiggywiggy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-48",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the ride outside the entrance to Witchyworld?",
+		"answers": [
+			"Cauldron Canyon",
+			"River Raft Rapids",
+			"Flume of Doom"
+		],
+		"correctAnswer": "Flume of Doom",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-49",
+		"game": "Banjo-Tooie",
+		"question": "Which of these is not an area on the Isle O' Hags?",
+		"answers": [
+			"Quagmire",
+			"Forest Grove",
+			"Wooded Hollow"
+		],
+		"correctAnswer": "Forest Grove",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-50",
+		"game": "Banjo-Tooie",
+		"question": "Who lives in Honey B's Hive?",
+		"answers": [
+			"King Jingaling",
+			"Big Buzza the Bee Boss",
+			"Honey B"
+		],
+		"correctAnswer": "Honey B",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-51",
+		"game": "Banjo-Tooie",
+		"question": "What animal had a problem with a plague of flies?",
+		"answers": [
+			"A cow",
+			"A pterodactyl",
+			"A monkey"
+		],
+		"correctAnswer": "A cow",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-52",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of World 1?",
+		"answers": [
+			"Mayahem Temple",
+			"Glitter Gulch Mine",
+			"Mayahem Mine"
+		],
+		"correctAnswer": "Mayahem Temple",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-53",
+		"game": "Banjo-Tooie",
+		"question": "How did Banjo get inside the Kickball Stadium in Mayahem Temple?",
+		"answers": [
+			"With a Grenade Egg",
+			"Disguised as a Stony",
+			"Bribes the guard (Kazooie attempts this, much to Unogopaz's chagrin)"
+		],
+		"correctAnswer": "Disguised as a Stony",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-54",
+		"game": "Banjo-Tooie",
+		"question": "Which of these areas is found in Mayahem Temple?",
+		"answers": [
+			"Targitzan's Almost Sacred Chamber",
+			"Targitzan's Slightly Sacred Chamber",
+			"Targitzan's Super Secret Chamber"
+		],
+		"correctAnswer": "Targitzan's Slightly Sacred Chamber",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-55",
+		"game": "Banjo-Tooie",
+		"question": "Which image isn't on Mayahem Temple's prison switches?",
+		"answers": [
+			"A sun",
+			"Haley's Comet",
+			"A star"
+		],
+		"correctAnswer": "Haley's Comet",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-56",
+		"game": "Banjo-Tooie",
+		"question": "What does Mayahem Temple's catlike warrior baddy carry?",
+		"answers": [
+			"A club",
+			"A spade",
+			"The Queen of Hearts"
+		],
+		"correctAnswer": "A club",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-57",
+		"game": "Banjo-Tooie",
+		"question": "Which of these areas is not found in Mayahem Temple?",
+		"answers": [
+			"Jade Snake Grove",
+			"Kickball Stadium",
+			"Dart Gun Fields"
+		],
+		"correctAnswer": "Dart Gun Fields",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-58",
+		"game": "Banjo-Tooie",
+		"question": "What didn't the Jade Snake do in Mayahem Temple?",
+		"answers": [
+			"Bite Banjo",
+			"Sleep",
+			"Eat a Jiggy"
+		],
+		"correctAnswer": "Bite Banjo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-59",
+		"game": "Banjo-Tooie",
+		"question": "What spell did Mumbo perform in Mayahem Temple?",
+		"answers": [
+			"Summon",
+			"Power",
+			"Levitate"
+		],
+		"correctAnswer": "Summon",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-60",
+		"game": "Banjo-Tooie",
+		"question": "How are Mayahem Temple's statue dart guns deactivated?",
+		"answers": [
+			"With a big switch",
+			"Using the Bill Drill",
+			"Firing an egg between their eyes"
+		],
+		"correctAnswer": "Firing an egg between their eyes",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-61",
+		"game": "Banjo-Tooie",
+		"question": "What do you have to shoot to gain entry to Mayahem Temple's Treasure Chamber?",
+		"answers": [
+			"Mumbo's Head",
+			"Snake Heads",
+			"Flies"
+		],
+		"correctAnswer": "Snake Heads",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-62",
+		"game": "Banjo-Tooie",
+		"question": "What is Targitzan the Mayan god of?",
+		"answers": [
+			"Sunlight",
+			"Target Shooting",
+			"Tiddlywinks"
+		],
+		"correctAnswer": "Target Shooting",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-63",
+		"game": "Banjo-Tooie",
+		"question": "What is found at the top of the highest structure in Mayahem Temple?",
+		"answers": [
+			"Jamjars",
+			"Jinjo",
+			"Jiggy"
+		],
+		"correctAnswer": "Jiggy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-64",
+		"game": "Banjo-Tooie",
+		"question": "Who is the 'Mighty Mayan God of Target Shooting'?",
+		"answers": [
+			"Marzipan",
+			"Fryinpanz",
+			"Targitzan"
+		],
+		"correctAnswer": "Targitzan",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-65",
+		"game": "Banjo-Tooie",
+		"question": "What color are the feathers on the darts fired by the Mayahem Temple statue dart guns?",
+		"answers": [
+			"Yellow",
+			"Blue",
+			"Red"
+		],
+		"correctAnswer": "Red",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-66",
+		"game": "Banjo-Tooie",
+		"question": "What had Terrydactyland's nasty Unga Cavemen stole from Mayahem Temple?",
+		"answers": [
+			"A car",
+			"A sacred stone",
+			"A gold relic"
+		],
+		"correctAnswer": "A gold relic",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-67",
+		"game": "Banjo-Tooie",
+		"question": "How many kickball coaches offer advice in Mayahem Temple?",
+		"answers": [
+			"3",
+			"1",
+			"5"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-68",
+		"game": "Banjo-Tooie",
+		"question": "What had the prospector lost in Glitter Gulch Mine?",
+		"answers": [
+			"His partner",
+			"His wallet",
+			"His pickaxe"
+		],
+		"correctAnswer": "His partner",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-69",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of World 2?",
+		"answers": [
+			"Jolly Roger's Mine",
+			"Glitter Gulch Mine",
+			"Grunty's Mine"
+		],
+		"correctAnswer": "Glitter Gulch Mine",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-70",
+		"game": "Banjo-Tooie",
+		"question": "Who lurked in the train's boiler in Glitter Gulch Mine?",
+		"answers": [
+			"Old King Coal",
+			"Big Bad Boiler Beast",
+			"Master Pufta"
+		],
+		"correctAnswer": "Old King Coal",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-71",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the train that travels between the worlds?",
+		"answers": [
+			"Chuffy",
+			"Pufta",
+			"Guffo"
+		],
+		"correctAnswer": "Chuffy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-72",
+		"game": "Banjo-Tooie",
+		"question": "What is on the picture in the Prospector's Cabin in Glitter Gulch Mine?",
+		"answers": [
+			"He and his wife",
+			"He and his partner",
+			"He and some glamour models"
+		],
+		"correctAnswer": "He and his partner",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-73",
+		"game": "Banjo-Tooie",
+		"question": "What was stuck in Glitter Gulch Mine that belonged in Witchyworld?",
+		"answers": [
+			"The prospector",
+			"The burger stall owner",
+			"The saucer"
+		],
+		"correctAnswer": "The saucer",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-74",
+		"game": "Banjo-Tooie",
+		"question": "What color is the toxic gas in Glitter Gulch Mine?",
+		"answers": [
+			"Purple",
+			"Green",
+			"Browny Yellow"
+		],
+		"correctAnswer": "Green",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-75",
+		"game": "Banjo-Tooie",
+		"question": "What tool attacks Banjo in Glitter Gulch Mine?",
+		"answers": [
+			"A shovel",
+			"A cordless drill",
+			"A hammer"
+		],
+		"correctAnswer": "A shovel",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-76",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the birdlike character in Glitter Gulch Mine?",
+		"answers": [
+			"Crow Joe",
+			"Parakeet Pete",
+			"Canary Mary"
+		],
+		"correctAnswer": "Canary Mary",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-77",
+		"game": "Banjo-Tooie",
+		"question": "What spell does Mumbo perform in Glitter Gulch Mine?",
+		"answers": [
+			"Sunlight",
+			"1000-year curse",
+			"Levitate"
+		],
+		"correctAnswer": "Levitate",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-78",
+		"game": "Banjo-Tooie",
+		"question": "What mine-related feature is not in Glitter Gulch Mine?",
+		"answers": [
+			"A rail track",
+			"A drill",
+			"A power generator"
+		],
+		"correctAnswer": "A drill",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-79",
+		"game": "Banjo-Tooie",
+		"question": "How many water tubs are in the Water Storage Cavern in Glitter Gulch Mine?",
+		"answers": [
+			"2",
+			"3",
+			"4"
+		],
+		"correctAnswer": "2",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-80",
+		"game": "Banjo-Tooie",
+		"question": "What two items were won on Glitter Gulch Mine's handcart race?",
+		"answers": [
+			"A Jiggy and a treble clef",
+			"A burger and some fries",
+			"A Jiggy and a Cheato page"
+		],
+		"correctAnswer": "A Jiggy and a Cheato page",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-81",
+		"game": "Banjo-Tooie",
+		"question": "Who is Canary Mary in Glitter Gulch Mine?",
+		"answers": [
+			"A mad prospector",
+			"A train",
+			"A crazy birdwoman"
+		],
+		"correctAnswer": "A crazy birdwoman",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-82",
+		"game": "Banjo-Tooie",
+		"question": "What is in the Haunted Cavern's Zoo?",
+		"answers": [
+			"Alien Child (though there is a Jinjo referred to as a \"Weird Killer Alien\")",
+			"The Sick Styracosaurus (one Styracosaurus is there though)",
+			"Gobi the Camel"
+		],
+		"correctAnswer": "Gobi the Camel",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-83",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the saucer ride in Witchyworld?",
+		"answers": [
+			"Saucer of Milk",
+			"Saucer of Peril",
+			"Saucer of Tragedy"
+		],
+		"correctAnswer": "Saucer of Peril",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-84",
+		"game": "Banjo-Tooie",
+		"question": "What is Witchyworld's inflatable castle called?",
+		"answers": [
+			"Crazy Castle",
+			"Fort O' Fun",
+			"Silly Stockade"
+		],
+		"correctAnswer": "Crazy Castle",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-85",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of World 3?",
+		"answers": [
+			"Witchyworld",
+			"Jolly Roger's Lagoon",
+			"Jolly's Circus O' Fun"
+		],
+		"correctAnswer": "Witchyworld",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-86",
+		"game": "Banjo-Tooie",
+		"question": "Where is the Jiggy located in Witchyworld's Star Spinner?",
+		"answers": [
+			"In a crater",
+			"Under a UFO",
+			"On top of a planet"
+		],
+		"correctAnswer": "On top of a planet",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-87",
+		"game": "Banjo-Tooie",
+		"question": "What is Mr. Patch announced as in Witchyworld?",
+		"answers": [
+			"Bizarre bouncing blow-up blimp",
+			"Ridiculous rotund rubber ruffian",
+			"Strange wobbly inflatable thing"
+		],
+		"correctAnswer": "Strange wobbly inflatable thing",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-88",
+		"game": "Banjo-Tooie",
+		"question": "Why was Witchyworld closed?",
+		"answers": [
+			"Appalling safety record",
+			"All the rides were broken",
+			"The staff were on strike"
+		],
+		"correctAnswer": "Appalling safety record",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-89",
+		"game": "Banjo-Tooie",
+		"question": "What does Humba Wumba change Banjo into in Witchyworld?",
+		"answers": [
+			"A van",
+			"A washing machine",
+			"A kitchen sink"
+		],
+		"correctAnswer": "A van",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-90",
+		"game": "Banjo-Tooie",
+		"question": "What color is Witchyworld's big top tent?",
+		"answers": [
+			"Blue and White",
+			"Red and White",
+			"Black and Blue"
+		],
+		"correctAnswer": "Blue and White",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-91",
+		"game": "Banjo-Tooie",
+		"question": "What fairground fast food is not available in Witchyworld?",
+		"answers": [
+			"Burgers",
+			"Doughnuts",
+			"Fries"
+		],
+		"correctAnswer": "Doughnuts",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-92",
+		"game": "Banjo-Tooie",
+		"question": "What happens inside Madame Grunty's tent in Witchyworld?",
+		"answers": [
+			"Inflatable boss fighting",
+			"Fortune telling",
+			"Drinking"
+		],
+		"correctAnswer": "Fortune telling",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-93",
+		"game": "Banjo-Tooie",
+		"question": "What is Witchyworld's strength-based attraction called?",
+		"answers": [
+			"Stagecoach of Might",
+			"Cactus of Strength",
+			"Poncho of Power"
+		],
+		"correctAnswer": "Cactus of Strength",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-94",
+		"game": "Banjo-Tooie",
+		"question": "How many tickets are required to get into Witchyworld's Big Top Tent?",
+		"answers": [
+			"3",
+			"4",
+			"6"
+		],
+		"correctAnswer": "4",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-95",
+		"game": "Banjo-Tooie",
+		"question": "What spell does Mumbo perform in Witchyworld?",
+		"answers": [
+			"Power",
+			"Turned lead into gold",
+			"Life force"
+		],
+		"correctAnswer": "Power",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-96",
+		"game": "Banjo-Tooie",
+		"question": "In the Witchyworld Star Spinner, how many stars lead you up to the mechanical planet?",
+		"answers": [
+			"2",
+			"3",
+			"4"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-97",
+		"game": "Banjo-Tooie",
+		"question": "What does Mrs. Boggy say that Boggy should have done by the time she got home?",
+		"answers": [
+			"Put the dinner in the oven",
+			"Had a wash",
+			"Cleaned up the igloo"
+		],
+		"correctAnswer": "Put the dinner in the oven",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-98",
+		"game": "Banjo-Tooie",
+		"question": "Which character was an exhibit in Witchyworld's Cave of Horrors?",
+		"answers": [
+			"Mrs. Boggy",
+			"A sick dinosaur",
+			"Gobi the Camel"
+		],
+		"correctAnswer": "Gobi the Camel",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-99",
+		"game": "Banjo-Tooie",
+		"question": "Which two areas of Witchyworld does the cable car connect?",
+		"answers": [
+			"Spooky and space zones",
+			"Space and wild west zones",
+			"Space and no parking zones"
+		],
+		"correctAnswer": "Space and wild west zones",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-100",
+		"game": "Banjo-Tooie",
+		"question": "Which Banjo-Kazooie character guarded the big top entrance in Witchyworld?",
+		"answers": [
+			"Chimpy the Chimp",
+			"Clanker the Whale",
+			"Conga the Gorilla"
+		],
+		"correctAnswer": "Conga the Gorilla",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-101",
+		"game": "Banjo-Tooie",
+		"question": "What had Mrs. Boggy lost in Witchyworld?",
+		"answers": [
+			"Her Big Top tickets",
+			"Her burger and fries",
+			"Her children"
+		],
+		"correctAnswer": "Her children",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-102",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of Jolly Roger's partner in Jolly Roger's Lagoon?",
+		"answers": [
+			"Happy Haggy",
+			"Merry Maggie",
+			"Mucky Makky"
+		],
+		"correctAnswer": "Merry Maggie",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-103",
+		"game": "Banjo-Tooie",
+		"question": "Which sea-based creature is not seen in Jolly Roger's Lagoon?",
+		"answers": [
+			"Octopus",
+			"Shark",
+			"Anglerfish"
+		],
+		"correctAnswer": "Shark",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-104",
+		"game": "Banjo-Tooie",
+		"question": "Who is not found in Jolly's?",
+		"answers": [
+			"Captain Blubber",
+			"Jamjars",
+			"Jolly Roger"
+		],
+		"correctAnswer": "Captain Blubber",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-105",
+		"game": "Banjo-Tooie",
+		"question": "Which of these moves is learned in Jolly Roger's Lagoon?",
+		"answers": [
+			"Breegull Blaster",
+			"Bill Drill",
+			"Talon Torpedo"
+		],
+		"correctAnswer": "Talon Torpedo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-106",
+		"game": "Banjo-Tooie",
+		"question": "What does Blubber rent out from his waveracer shop in Jolly Roger's Lagoon?",
+		"answers": [
+			"Go-Karts",
+			"Videos",
+			"Waveracers"
+		],
+		"correctAnswer": "Waveracers",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-107",
+		"game": "Banjo-Tooie",
+		"question": "What is Lord Woo Fak Fak announced as in Jolly Roger's Lagoon?",
+		"answers": [
+			"High and mighty aquatic hero",
+			"Egotistical locker lurker",
+			"Self-important anglerfish"
+		],
+		"correctAnswer": "Self-important anglerfish",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-108",
+		"game": "Banjo-Tooie",
+		"question": "What was the pig in the cage in Jolly Roger's Lagoon trying to do?",
+		"answers": [
+			"Film the paintings",
+			"Repair the temple walls",
+			"Look for lost treasure"
+		],
+		"correctAnswer": "Film the paintings",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-109",
+		"game": "Banjo-Tooie",
+		"question": "What drink is on sale at Jolly's?",
+		"answers": [
+			"Orange Squash",
+			"Ginger Beer",
+			"Jolly's Juice"
+		],
+		"correctAnswer": "Ginger Beer",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-110",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the seasick pirate in Jolly's?",
+		"answers": [
+			"Foureyes",
+			"Blackeye",
+			"Browneye"
+		],
+		"correctAnswer": "Blackeye",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-111",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the giant anglerfish in Jolly Roger's Lagoon?",
+		"answers": [
+			"Baron Woo Fak Fak",
+			"Sir Woo Fak Fak",
+			"Lord Woo Fak Fak"
+		],
+		"correctAnswer": "Lord Woo Fak Fak",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-112",
+		"game": "Banjo-Tooie",
+		"question": "What name is on the locker you could enter in Jolly Roger's Lagoon?",
+		"answers": [
+			"M. Bates",
+			"D. Jones",
+			"W. Anchor"
+		],
+		"correctAnswer": "D. Jones",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-113",
+		"game": "Banjo-Tooie",
+		"question": "What object did the UFO aliens in Jolly Roger's Lagoon not carry?",
+		"answers": [
+			"A ray gun",
+			"A walking stick",
+			"A hammer"
+		],
+		"correctAnswer": "A hammer",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-114",
+		"game": "Banjo-Tooie",
+		"question": "Which area does not exist in Jolly Roger's Lagoon?",
+		"answers": [
+			"Anchor Repair Shed",
+			"Seaweed Sanctum",
+			"Temple of the Fishes"
+		],
+		"correctAnswer": "Anchor Repair Shed",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-115",
+		"game": "Banjo-Tooie",
+		"question": "What was Tiptup the turtle's problem in Jolly Roger's Lagoon?",
+		"answers": [
+			"His egg wouldn't hatch",
+			"He'd been hit with a cannonball",
+			"He'd lost his shell"
+		],
+		"correctAnswer": "His egg wouldn't hatch",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-116",
+		"game": "Banjo-Tooie",
+		"question": "What's unusual about the Mumbo Skull at Jolly Roger's Lagoon?",
+		"answers": [
+			"There was a Jiggy in it",
+			"An evil Mumbo lived inside",
+			"It had a secret passage"
+		],
+		"correctAnswer": "It had a secret passage",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-117",
+		"game": "Banjo-Tooie",
+		"question": "What was wrong with the pirate in Jolly's?",
+		"answers": [
+			"Homesick",
+			"Sickness and Diarrhoea",
+			"Seasick"
+		],
+		"correctAnswer": "Seasick",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-118",
+		"game": "Banjo-Tooie",
+		"question": "How many broken waveracers does Captain Blubber's shop have in Jolly Roger's Lagoon?",
+		"answers": [
+			"2",
+			"3",
+			"4"
+		],
+		"correctAnswer": "2",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-119",
+		"game": "Banjo-Tooie",
+		"question": "What is on Jolly's menu in Jolly Roger's Lagoon?",
+		"answers": [
+			"Seaman's Surprise",
+			"Cabin Boy's Sausage",
+			"Pirate Crew Stew"
+		],
+		"correctAnswer": "Seaman's Surprise",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-120",
+		"game": "Banjo-Tooie",
+		"question": "What was wrong with the aliens' UFO in Jolly Roger's Lagoon?",
+		"answers": [
+			"It had run out of fuel",
+			"The toilets were blocked",
+			"The computer was broken"
+		],
+		"correctAnswer": "It had run out of fuel",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-121",
+		"game": "Banjo-Tooie",
+		"question": "Who has one of the prizes from my last quiz, Grunty's Furnace Fun?",
+		"answers": [
+			"Captain Blubber",
+			"Pawno",
+			"Jolly"
+		],
+		"correctAnswer": "Pawno",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-122",
+		"game": "Banjo-Tooie",
+		"question": "Apart from D. Jones, all of the lockers in Jolly Roger's Lagoon display names of whom?",
+		"answers": [
+			"Famous movie stars",
+			"Former American presidents",
+			"Banjo-Tooie team members"
+		],
+		"correctAnswer": "Banjo-Tooie team members",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-123",
+		"game": "Banjo-Tooie",
+		"question": "How many daughters did Tiptup have in Jolly Roger's Lagoon?",
+		"answers": [
+			"5",
+			"19",
+			"2"
+		],
+		"correctAnswer": "19",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-124",
+		"game": "Banjo-Tooie",
+		"question": "Which of these was a boss character?",
+		"answers": [
+			"Old Queen Coal",
+			"Mrs. Patch",
+			"Lord Woo Fak Fak"
+		],
+		"correctAnswer": "Lord Woo Fak Fak",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-125",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the pawnbroker in Jolly Roger's Lagoon?",
+		"answers": [
+			"Razzle",
+			"Scunny",
+			"Pawno"
+		],
+		"correctAnswer": "Pawno",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-126",
+		"game": "Banjo-Tooie",
+		"question": "How do you gain entry to the big fish in Jolly Roger's Lagoon?",
+		"answers": [
+			"Pull on his tail",
+			"Feed him",
+			"Knock his teeth out"
+		],
+		"correctAnswer": "Knock his teeth out",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-127",
+		"game": "Banjo-Tooie",
+		"question": "In Jolly Roger's Lagoon what is the name of the wrecked ship at the bottom?",
+		"answers": [
+			"The Salty Hippo",
+			"It has no name",
+			"The Scurvy Seadog"
+		],
+		"correctAnswer": "It has no name",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-128",
+		"game": "Banjo-Tooie",
+		"question": "What problem did the swimming pool kids in Jolly Roger's Lagoon not have?",
+		"answers": [
+			"Their pool was too hot",
+			"Their pool was filthy",
+			"One of them had three arms"
+		],
+		"correctAnswer": "Their pool was too hot",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-129",
+		"game": "Banjo-Tooie",
+		"question": "What is wrong with the dinosaur who lived in the lake inside Terrydactyland's mountain?",
+		"answers": [
+			"Broken Neck",
+			"Stomach Cramp",
+			"Headache"
+		],
+		"correctAnswer": "Stomach Cramp",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-130",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the dinosaur who lived in Terrydactyland's lake?",
+		"answers": [
+			"Dippy",
+			"Chewadocus",
+			"Chompasaur"
+		],
+		"correctAnswer": "Dippy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-131",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the dinosaur who lived in Terrydactyland's interior lake?",
+		"answers": [
+			"Chompasaur",
+			"Chewadocus",
+			"Scoffasaur"
+		],
+		"correctAnswer": "Chompasaur",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-132",
+		"game": "Banjo-Tooie",
+		"question": "What move does Banjo learn on his own in Terrydactyland?",
+		"answers": [
+			"Taxi Pack",
+			"Sack Sack",
+			"Pack Whack"
+		],
+		"correctAnswer": "Taxi Pack",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-133",
+		"game": "Banjo-Tooie",
+		"question": "What do you have to shoot inside the Chompasaur's belly in Terrydactyland?",
+		"answers": [
+			"Boils",
+			"Balloons",
+			"Ulcers"
+		],
+		"correctAnswer": "Ulcers",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-134",
+		"game": "Banjo-Tooie",
+		"question": "What did one of the nice Oogle Boogle cavemen do?",
+		"answers": [
+			"Threw himself on the fire",
+			"Rubbed two sticks together",
+			"Scraped two rocks together"
+		],
+		"correctAnswer": "Rubbed two sticks together",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-135",
+		"game": "Banjo-Tooie",
+		"question": "What did the nice Oogle Boogle cavemen need in Terrydactyland?",
+		"answers": [
+			"Food and drink",
+			"Food and warmth",
+			"Furs and clubs"
+		],
+		"correctAnswer": "Food and warmth",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-136",
+		"game": "Banjo-Tooie",
+		"question": "Which area does not exist in Terrydactyland?",
+		"answers": [
+			"Stomping Plains",
+			"The Hatchery",
+			"River Passage"
+		],
+		"correctAnswer": "The Hatchery",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-137",
+		"game": "Banjo-Tooie",
+		"question": "What spell does Mumbo perform in Terrydactyland?",
+		"answers": [
+			"Enlarge",
+			"Bubonic Plague",
+			"Sunlight"
+		],
+		"correctAnswer": "Enlarge",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-138",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of Terrydactyland's two rival cavemen tribes?",
+		"answers": [
+			"Unga Bungas and Oogle Boogles",
+			"Unga Bungas and Oopsy Doopsies",
+			"Ugly Buglies and Oogle Boogles"
+		],
+		"correctAnswer": "Unga Bungas and Oogle Boogles",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-139",
+		"game": "Banjo-Tooie",
+		"question": "What did the giant pterodactyl accuse Banjo of in Terrydactyland?",
+		"answers": [
+			"Messing up his nest",
+			"Stealing his eggs",
+			"Hitting the smaller pterodactyls"
+		],
+		"correctAnswer": "Stealing his eggs",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-140",
+		"game": "Banjo-Tooie",
+		"question": "What type of dinosaur are Terrydactyland's mother and three kids?",
+		"answers": [
+			"Styrofoamus",
+			"Styroramoanasaurus",
+			"Styracosaurus"
+		],
+		"correctAnswer": "Styracosaurus",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-141",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the giant pterodactyl in Terrydactyland?",
+		"answers": [
+			"Larry",
+			"Barry",
+			"Terry"
+		],
+		"correctAnswer": "Terry",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-142",
+		"game": "Banjo-Tooie",
+		"question": "What dinosaur type is not found in Terrydactyland?",
+		"answers": [
+			"Stegosaurus",
+			"Velociraptor",
+			"Pterodactyl"
+		],
+		"correctAnswer": "Velociraptor",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-143",
+		"game": "Banjo-Tooie",
+		"question": "Which of these wasn't a problem that Terrydactyland's dinosaur family kids had?",
+		"answers": [
+			"Sickness",
+			"Too big",
+			"Too small"
+		],
+		"correctAnswer": "Too big",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-144",
+		"game": "Banjo-Tooie",
+		"question": "What giant-footed dinosaur tries to crush you in Terrydactyland?",
+		"answers": [
+			"Stepasaurus",
+			"Stomponadon",
+			"Chompasaur"
+		],
+		"correctAnswer": "Stomponadon",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-145",
+		"game": "Banjo-Tooie",
+		"question": "How many floors does Grunty Industries' service elevator stop at?",
+		"answers": [
+			"4",
+			"5",
+			"6"
+		],
+		"correctAnswer": "5",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-146",
+		"game": "Banjo-Tooie",
+		"question": "The oil pipeline in the Grunty Industries Waste Disposal Plant comes from where?",
+		"answers": [
+			"Jolly Roger's Lagoon",
+			"Glitter Gulch Mine",
+			"Hailfire Peaks"
+		],
+		"correctAnswer": "Hailfire Peaks",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-147",
+		"game": "Banjo-Tooie",
+		"question": "What is at the very top of the lift shaft in Grunty Industries?",
+		"answers": [
+			"Signposts",
+			"A Jinjo",
+			"An egg nest"
+		],
+		"correctAnswer": "Signposts",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-148",
+		"game": "Banjo-Tooie",
+		"question": "What was unusual about the Mumbo Skull in Grunty Industries?",
+		"answers": [
+			"There wasn't one",
+			"It was made of metal",
+			"It had a secret passage"
+		],
+		"correctAnswer": "It was made of metal",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-149",
+		"game": "Banjo-Tooie",
+		"question": "The water pipeline in the Grunty Industries waste disposal plant comes from where?",
+		"answers": [
+			"Glitter Gulch Mine",
+			"Jolly Roger's Lagoon",
+			"Hailfire Peaks"
+		],
+		"correctAnswer": "Jolly Roger's Lagoon",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-150",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the factory in World 6?",
+		"answers": [
+			"Grunty Industries",
+			"Witchyworks, Inc.",
+			"Witch Industrials"
+		],
+		"correctAnswer": "Grunty Industries",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-151",
+		"game": "Banjo-Tooie",
+		"question": "What is at the top of Grunty Industries' chimney stack?",
+		"answers": [
+			"Empty honeycomb",
+			"A Jinjo",
+			"Jamjars"
+		],
+		"correctAnswer": "Empty honeycomb",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-152",
+		"game": "Banjo-Tooie",
+		"question": "How many different ways into the factory in Grunty Industries are there?",
+		"answers": [
+			"13",
+			"11",
+			"9"
+		],
+		"correctAnswer": "11",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-153",
+		"game": "Banjo-Tooie",
+		"question": "What item of clothing does Banjo the Washing Machine fire in Grunty Industries?",
+		"answers": [
+			"Shorts (Underwear)",
+			"Socks",
+			"Shirts"
+		],
+		"correctAnswer": "Shorts (Underwear)",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-154",
+		"game": "Banjo-Tooie",
+		"question": "Which is not a cable color in Grunty Industries' Cable Room?",
+		"answers": [
+			"White",
+			"Yellow",
+			"Black"
+		],
+		"correctAnswer": "Black",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-155",
+		"game": "Banjo-Tooie",
+		"question": "What is Weldar announced as in Grunty Industries?",
+		"answers": [
+			"Sonically limited welding torch",
+			"Visually impaired welding torch",
+			"Nasally congested welding torch"
+		],
+		"correctAnswer": "Visually impaired welding torch",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-156",
+		"game": "Banjo-Tooie",
+		"question": "What spell does Mumbo perform in Grunty Industries?",
+		"answers": [
+			"Petrify",
+			"EMP",
+			"Enlarge"
+		],
+		"correctAnswer": "EMP",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-157",
+		"game": "Banjo-Tooie",
+		"question": "Which Jet Force Gemini character can you find a poster of in Grunty Industries?",
+		"answers": [
+			"Vela",
+			"Juno",
+			"Lupus"
+		],
+		"correctAnswer": "Vela",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-158",
+		"game": "Banjo-Tooie",
+		"question": "What is the color of the rotating lights in Grunty Industries?",
+		"answers": [
+			"Yellow",
+			"Purple",
+			"Red"
+		],
+		"correctAnswer": "Yellow",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-159",
+		"game": "Banjo-Tooie",
+		"question": "What is written on the electromagnet cover in Grunty Industries?",
+		"answers": [
+			"Caution - Stay Clear",
+			"Danger - High Voltage",
+			"Warning - Powerful Magnet"
+		],
+		"correctAnswer": "Danger - High Voltage",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-160",
+		"game": "Banjo-Tooie",
+		"question": "Which of these is an area in Grunty Industries?",
+		"answers": [
+			"Transport Depot",
+			"Repair Depot",
+			"Delivery Depot"
+		],
+		"correctAnswer": "Repair Depot",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-161",
+		"game": "Banjo-Tooie",
+		"question": "What is the main danger in Grunty Industries' Quality Control?",
+		"answers": [
+			"Toxic gas",
+			"Crushers",
+			"Laser beams"
+		],
+		"correctAnswer": "Toxic gas",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-162",
+		"game": "Banjo-Tooie",
+		"question": "What brand of battery is used to open the battery-operated doors in Grunty Industries?",
+		"answers": [
+			"Bazza",
+			"Lezza",
+			"Shazza"
+		],
+		"correctAnswer": "Bazza",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-163",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of Grunty Industries' boss character?",
+		"answers": [
+			"Wellard",
+			"Weldar",
+			"Weldup"
+		],
+		"correctAnswer": "Weldar",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-164",
+		"game": "Banjo-Tooie",
+		"question": "What is blocking the vents in Grunty Industries' Sewer System?",
+		"answers": [
+			"Clinkers",
+			"Turdlets",
+			"Squitters"
+		],
+		"correctAnswer": "Clinkers",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-165",
+		"game": "Banjo-Tooie",
+		"question": "How many chimneys does the factory have in Grunty Industries?",
+		"answers": [
+			"0",
+			"1",
+			"2"
+		],
+		"correctAnswer": "2",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-166",
+		"game": "Banjo-Tooie",
+		"question": "What pressure level is shown on the exterior dials of Grunty Industries' Trash Compactor?",
+		"answers": [
+			"10",
+			"50",
+			"125"
+		],
+		"correctAnswer": "10",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-167",
+		"game": "Banjo-Tooie",
+		"question": "Which of these isn't an area in Grunty Industries?",
+		"answers": [
+			"Boiler Plant",
+			"Generator Plant",
+			"Air Conditioning Plant"
+		],
+		"correctAnswer": "Generator Plant",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-168",
+		"game": "Banjo-Tooie",
+		"question": "What is packed in Grunty Industries' packing room?",
+		"answers": [
+			"Twinklies",
+			"Nuts, bolts and washers",
+			"Chocolate"
+		],
+		"correctAnswer": "Twinklies",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-169",
+		"game": "Banjo-Tooie",
+		"question": "In Grunty Industries, what is wrong with Weldar the welding torch?",
+		"answers": [
+			"He has stomach cramps",
+			"His eyesight is bad",
+			"His nozzle is sore"
+		],
+		"correctAnswer": "His eyesight is bad",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-170",
+		"game": "Banjo-Tooie",
+		"question": "In Grunty Industries, what do the mean factory workers try to whack you with?",
+		"answers": [
+			"A wrench",
+			"A hammer",
+			"A pillow"
+		],
+		"correctAnswer": "A wrench",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-171",
+		"game": "Banjo-Tooie",
+		"question": "Why did Loggo complain in Grunty Industries?",
+		"answers": [
+			"He needed unblocking",
+			"He needed a cleaning",
+			"He needed flushing"
+		],
+		"correctAnswer": "He needed unblocking",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-172",
+		"game": "Banjo-Tooie",
+		"question": "What is on the wallpaper in the factory workers quarters?",
+		"answers": [
+			"Mumbo",
+			"Joanna Dark",
+			"Gruntilda"
+		],
+		"correctAnswer": "Mumbo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-173",
+		"game": "Banjo-Tooie",
+		"question": "Which game does not have a refrigerator magnet in the Workers Quarters in Grunty Industries?",
+		"answers": [
+			"Jet Force Gemini",
+			"Perfect Dark",
+			"Banjo-Kazooie"
+		],
+		"correctAnswer": "Banjo-Kazooie",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-174",
+		"game": "Banjo-Tooie",
+		"question": "Boggy the Polar Bear has given up sled racing to do what?",
+		"answers": [
+			"Go fishing",
+			"Watch TV",
+			"Read pawn magazines"
+		],
+		"correctAnswer": "Watch TV",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-175",
+		"game": "Banjo-Tooie",
+		"question": "What are the names of Mr. and Mrs. Ice Cube in Hailfire Peaks?",
+		"answers": [
+			"Ed and Gabby",
+			"Albert and Ethel",
+			"George and Mildred"
+		],
+		"correctAnswer": "George and Mildred",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-176",
+		"game": "Banjo-Tooie",
+		"question": "Which of these is one of Boggy's kids?",
+		"answers": [
+			"Soggy",
+			"Doggy",
+			"Foggy"
+		],
+		"correctAnswer": "Soggy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-177",
+		"game": "Banjo-Tooie",
+		"question": "Which of these is an area in Hailfire Peaks?",
+		"answers": [
+			"Icicle Grotto",
+			"Boggy's Den",
+			"Crystal Caverns"
+		],
+		"correctAnswer": "Icicle Grotto",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-178",
+		"game": "Banjo-Tooie",
+		"question": "What is the color of Boggy the polar bear's bedspread in his Hailfire Peaks igloo?",
+		"answers": [
+			"Purple and green",
+			"Red and blue",
+			"Orange and yellow"
+		],
+		"correctAnswer": "Orange and yellow",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-179",
+		"game": "Banjo-Tooie",
+		"question": "Why couldn't Chuffy the train travel to the ice side of Hailfire Peaks?",
+		"answers": [
+			"Tracks didn't go there",
+			"Ran out of steam",
+			"Boiler was too hot"
+		],
+		"correctAnswer": "Boiler was too hot",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-180",
+		"game": "Banjo-Tooie",
+		"question": "On Hailfire Peaks, how many different sizes of Banjo the snowball are there?",
+		"answers": [
+			"4",
+			"5",
+			"6"
+		],
+		"correctAnswer": "5",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-181",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the frozen explorer in Hailfire Peaks?",
+		"answers": [
+			"Sabreman",
+			"Daggerchap",
+			"Cutlass Guy"
+		],
+		"correctAnswer": "Sabreman",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-182",
+		"game": "Banjo-Tooie",
+		"question": "What wall-dwelling fiery object attacks you in Hailfire Peaks?",
+		"answers": [
+			"A burning torch",
+			"A massive foot",
+			"A giant hand"
+		],
+		"correctAnswer": "A giant hand",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-183",
+		"game": "Banjo-Tooie",
+		"question": "Which of these isn't an area in Hailfire Peaks?",
+		"answers": [
+			"Glacier Grotto",
+			"Lava Crater",
+			"Inside the Volcano"
+		],
+		"correctAnswer": "Glacier Grotto",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-184",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the big-footed yeti in Hailfire Peaks?",
+		"answers": [
+			"Biggafoot",
+			"Biggoboot",
+			"Clubbafoot"
+		],
+		"correctAnswer": "Biggafoot",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-185",
+		"game": "Banjo-Tooie",
+		"question": "Who might you find lurking on the ice side of Hailfire Peaks?",
+		"answers": [
+			"Biggahead",
+			"Biggafoot",
+			"Biggabutt"
+		],
+		"correctAnswer": "Biggafoot",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-186",
+		"game": "Banjo-Tooie",
+		"question": "Which item isn't found inside an ice cube in Hailfire Peaks?",
+		"answers": [
+			"A Jinjo",
+			"A treble clef",
+			"A Cheato page"
+		],
+		"correctAnswer": "A Cheato page",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-187",
+		"game": "Banjo-Tooie",
+		"question": "What spell does Mumbo perform in Hailfire Peaks?",
+		"answers": [
+			"Sunlight",
+			"Stormcloud",
+			"Life Force"
+		],
+		"correctAnswer": "Life Force",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-188",
+		"game": "Banjo-Tooie",
+		"question": "How did Gobi the camel help you once he'd reached Hailfire Peaks?",
+		"answers": [
+			"He started the oil drill",
+			"He cooled the train",
+			"He freed Sabreman"
+		],
+		"correctAnswer": "He cooled the train",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-189",
+		"game": "Banjo-Tooie",
+		"question": "What object is the alien girl holding in Hailfire Peaks?",
+		"answers": [
+			"A mirror",
+			"A hairbrush",
+			"A ray gun"
+		],
+		"correctAnswer": "A mirror",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-190",
+		"game": "Banjo-Tooie",
+		"question": "What does Hailfire Peaks' oil drill unearth?",
+		"answers": [
+			"An alien kid",
+			"Oil",
+			"A Jiggy"
+		],
+		"correctAnswer": "A Jiggy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-191",
+		"game": "Banjo-Tooie",
+		"question": "How many icicles fall from the Icicle Grotto roof in Hailfire Peaks?",
+		"answers": [
+			"5",
+			"7",
+			"10"
+		],
+		"correctAnswer": "7",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-192",
+		"game": "Banjo-Tooie",
+		"question": "What game is played in Hailfire Peaks' Colosseum?",
+		"answers": [
+			"Kickball",
+			"Table football",
+			"Pinball"
+		],
+		"correctAnswer": "Kickball",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-193",
+		"game": "Banjo-Tooie",
+		"question": "How many points do the players start with in the semifinal game of the colosseum kickball?",
+		"answers": [
+			"0",
+			"25",
+			"50"
+		],
+		"correctAnswer": "50",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-194",
+		"game": "Banjo-Tooie",
+		"question": "What does Boggy the polar bear want to eat in Hailfire Peaks?",
+		"answers": [
+			"Pizza (the dragons want this though)",
+			"Fish",
+			"Burgers and Fries (Boggy's kids want this though)"
+		],
+		"correctAnswer": "Fish",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-195",
+		"game": "Banjo-Tooie",
+		"question": "Since when has Sabreman been frozen in his block of ice in Hailfire Peaks?",
+		"answers": [
+			"1982",
+			"1984",
+			"1986"
+		],
+		"correctAnswer": "1984",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-196",
+		"game": "Banjo-Tooie",
+		"question": "What miniature doll is one of the alien kids holding on Hailfire Peaks?",
+		"answers": [
+			"Jinjo",
+			"Mumbo",
+			"Banjo"
+		],
+		"correctAnswer": "Jinjo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-197",
+		"game": "Banjo-Tooie",
+		"question": "What falls from the Icicle Grotto roof in Hailfire Peaks?",
+		"answers": [
+			"Light fixtures",
+			"Icicles",
+			"Rocks"
+		],
+		"correctAnswer": "Icicles",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-198",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of a dragon boss brother in Hailfire Peaks?",
+		"answers": [
+			"Silly Billy",
+			"Hottie Tottie",
+			"Chilly Willy"
+		],
+		"correctAnswer": "Chilly Willy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-199",
+		"game": "Banjo-Tooie",
+		"question": "Where would you find a big oil drill?",
+		"answers": [
+			"Hailfire Peaks (Icy Side)",
+			"Grunty Industries",
+			"Hailfire Peaks (Lava Side)"
+		],
+		"correctAnswer": "Hailfire Peaks (Icy Side)",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-200",
+		"game": "Banjo-Tooie",
+		"question": "How many alien kids on Hailfire Peaks were there?",
+		"answers": [
+			"4",
+			"3",
+			"2"
+		],
+		"correctAnswer": "3",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-201",
+		"game": "Banjo-Tooie",
+		"question": "What is Mingy Jongo announced as in Cloud Cuckooland?",
+		"answers": [
+			"Devious Mumbo-A-Like",
+			"Fiendish Master of Disguise",
+			"Crafty Shaman Impersonator"
+		],
+		"correctAnswer": "Crafty Shaman Impersonator",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-202",
+		"game": "Banjo-Tooie",
+		"question": "Which Banjo-Kazooie character can be seen on the side of the milk carton in Cloud Cuckooland?",
+		"answers": [
+			"Tooty",
+			"Mr Vile",
+			"Brentilda"
+		],
+		"correctAnswer": "Tooty",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-203",
+		"game": "Banjo-Tooie",
+		"question": "Which of these areas is home to Guffo in Cloud Cuckooland?",
+		"answers": [
+			"Inside the Trash Can",
+			"Inside the Jelly Castle",
+			"Inside the Snack Tin"
+		],
+		"correctAnswer": "Inside the Trash Can",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-204",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of sky-high world 8?",
+		"answers": [
+			"Cloud Cuckooland",
+			"Cloud Kingdom",
+			"Fluffy Cloudland"
+		],
+		"correctAnswer": "Cloud Cuckooland",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-205",
+		"game": "Banjo-Tooie",
+		"question": "How many Jiggies do you have to shoot in Cloud Cuckooland's Pot O' Gold game to win a Cheato Page?",
+		"answers": [
+			"50",
+			"75",
+			"90"
+		],
+		"correctAnswer": "75",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-206",
+		"game": "Banjo-Tooie",
+		"question": "What can be raced around Cloud Cuckooland?",
+		"answers": [
+			"A clockwork mouse",
+			"A battery-powered bird",
+			"A wind-up tortoise"
+		],
+		"correctAnswer": "A clockwork mouse",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-207",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of Cloud Cuckooland's Athlete?",
+		"answers": [
+			"Mr. Fat",
+			"Mr. Fit",
+			"Mr. Fab"
+		],
+		"correctAnswer": "Mr. Fit",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-208",
+		"game": "Banjo-Tooie",
+		"question": "What color is Cloud Cuckooland's Jelly Castle?",
+		"answers": [
+			"Strawberry (red)",
+			"Orange",
+			"Lime"
+		],
+		"correctAnswer": "Strawberry (red)",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-209",
+		"game": "Banjo-Tooie",
+		"question": "By which method could you travel around Cloud Cuckooland?",
+		"answers": [
+			"Cannon Plants",
+			"Mushroom Taxis",
+			"Flower Gliders"
+		],
+		"correctAnswer": "Cannon Plants",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-210",
+		"game": "Banjo-Tooie",
+		"question": "Which is a weapon used by the flat bad guys inside Cloud Cuckooland's Central Cavern?",
+		"answers": [
+			"A pork chop",
+			"A hot dog sausage",
+			"A fish"
+		],
+		"correctAnswer": "A hot dog sausage",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-211",
+		"game": "Banjo-Tooie",
+		"question": "Which is a weapon used by the flat bad guys inside Cloud Cuckooland's Central Cavern?",
+		"answers": [
+			"A banana",
+			"A candy cane",
+			"A baseball bat"
+		],
+		"correctAnswer": "A candy cane",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-212",
+		"game": "Banjo-Tooie",
+		"question": "What is at the very top of Cloud Cuckooland?",
+		"answers": [
+			"A cuckoo",
+			"A wasp statue",
+			"The hive entrance"
+		],
+		"correctAnswer": "A wasp statue",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-213",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of Cloud Cuckooland's talking safe?",
+		"answers": [
+			"Superstash Deluxe",
+			"Swagbox Supreme",
+			"Booty Grabber Pro"
+		],
+		"correctAnswer": "Superstash Deluxe",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-214",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of Mumbo's cyborg impersonator?",
+		"answers": [
+			"Mingy Jongo",
+			"Jinja Minga",
+			"Spongy Mattross"
+		],
+		"correctAnswer": "Mingy Jongo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-215",
+		"game": "Banjo-Tooie",
+		"question": "What brand of food container is not seen in Cloud Cuckooland's trash can?",
+		"answers": [
+			"Salted Snack Treats",
+			"Snacky Fatty Chocs",
+			"Wonderbarf Snacks"
+		],
+		"correctAnswer": "Wonderbarf Snacks",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-216",
+		"game": "Banjo-Tooie",
+		"question": "What is the combination of Cloud Cuckooland's talking safe?",
+		"answers": [
+			"0898",
+			"1984",
+			"2001"
+		],
+		"correctAnswer": "1984",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-217",
+		"game": "Banjo-Tooie",
+		"question": "What's found inside Cloud Cuckooland's cheese wedge?",
+		"answers": [
+			"Tomatoes",
+			"Onions",
+			"Biscuits"
+		],
+		"correctAnswer": "Onions",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-218",
+		"game": "Banjo-Tooie",
+		"question": "How many ways are there into Cloud Cuckooland's central cavern?",
+		"answers": [
+			"9",
+			"12",
+			"15"
+		],
+		"correctAnswer": "12",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-219",
+		"game": "Banjo-Tooie",
+		"question": "Which spell does Mumbo perform in Cloud Cuckooland?",
+		"answers": [
+			"Levitate",
+			"Rain Dance",
+			"Sunlight"
+		],
+		"correctAnswer": "Rain Dance",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-220",
+		"game": "Banjo-Tooie",
+		"question": "What's found inside Cloud Cuckooland's Pot O' Gold?",
+		"answers": [
+			"A hoard of stolen gold",
+			"Jamjars' secret ability",
+			"A shooting game"
+		],
+		"correctAnswer": "A shooting game",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-221",
+		"game": "Banjo-Tooie",
+		"question": "What label would you find on the bottle inside Cloud Cuckooland's Trash Can?",
+		"answers": [
+			"Jolly's Juice",
+			"Mingella's Milk",
+			"Wumba's Water"
+		],
+		"correctAnswer": "Jolly's Juice",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-222",
+		"game": "Banjo-Tooie",
+		"question": "Which character first seen in an earlier world made a Cloud Cuckooland reappearance?",
+		"answers": [
+			"Canary Mary",
+			"The aliens",
+			"Gobi"
+		],
+		"correctAnswer": "Canary Mary",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-223",
+		"game": "Banjo-Tooie",
+		"question": "What did the Zubba want you to do in his hive on Cloud Cuckooland?",
+		"answers": [
+			"Shoot his friends",
+			"Collect the money",
+			"Find the queen"
+		],
+		"correctAnswer": "Shoot his friends",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-224",
+		"game": "Banjo-Tooie",
+		"question": "What is the full name of Cloud Cuckooland's floating creature?",
+		"answers": [
+			"Floaty Maximus",
+			"Floatsum Jetsum",
+			"Floatus Floatium"
+		],
+		"correctAnswer": "Floatus Floatium",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-225",
+		"game": "Banjo-Tooie",
+		"question": "Which of these is not one of the challenges of Cloud Cuckooland's athlete?",
+		"answers": [
+			"Sprint",
+			"Long jump",
+			"Sack race"
+		],
+		"correctAnswer": "Long jump",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-226",
+		"game": "Banjo-Tooie",
+		"question": "What can be found in Cloud Cuckooland?",
+		"answers": [
+			"A cockerel",
+			"A cuckoo",
+			"A canary"
+		],
+		"correctAnswer": "A canary",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-227",
+		"game": "Banjo-Tooie",
+		"question": "Who has a germ problem in his Cloud Cuckooland trash can?",
+		"answers": [
+			"Guffo",
+			"Duffa",
+			"Puff-Puff"
+		],
+		"correctAnswer": "Guffo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-228",
+		"game": "Banjo-Tooie",
+		"question": "What did Klungo say he was going to do as a new career?",
+		"answers": [
+			"Sell used cars",
+			"Make games",
+			"Become a DJ"
+		],
+		"correctAnswer": "Make games",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-229",
+		"game": "Banjo-Tooie",
+		"question": "What is the background of the quiz logo on the wall over there?",
+		"answers": [
+			"Me and my sisters",
+			"A fork of lightning",
+			"The gun tower"
+		],
+		"correctAnswer": "A fork of lightning",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-230",
+		"game": "Banjo-Tooie",
+		"question": "How heavy is the weight above your stupid head?",
+		"answers": [
+			"1 ton",
+			"10 tons",
+			"100 tons"
+		],
+		"correctAnswer": "1 ton",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-231",
+		"game": "Banjo-Tooie",
+		"question": "What shape is the stand that I'm reading these questions from?",
+		"answers": [
+			"Circular",
+			"Star-Shaped",
+			"Square"
+		],
+		"correctAnswer": "Star-Shaped",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-232",
+		"game": "Banjo-Tooie",
+		"question": "What was the name of the first game I starred in?",
+		"answers": [
+			"Perfect Grunty",
+			"Grunty Kong 64",
+			"Banjo Kazooie"
+		],
+		"correctAnswer": "Banjo Kazooie",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-233",
+		"game": "Banjo-Tooie",
+		"question": "Who is on the front of the Banjo-Kazooie box?",
+		"answers": [
+			"Banjo, Kazooie and Donkey Kong",
+			"Banjo, Kazooie and Gruntilda",
+			"Banjo, Kazooie and Mumbo"
+		],
+		"correctAnswer": "Banjo, Kazooie and Mumbo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-234",
+		"game": "Banjo-Tooie",
+		"question": "Who is the largest character on the back of the Banjo-Tooie box?",
+		"answers": [
+			"Banjo",
+			"Gruntilda",
+			"Mumbo Jumbo"
+		],
+		"correctAnswer": "Gruntilda",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-235",
+		"game": "Banjo-Tooie",
+		"question": "What ESRB rating has Banjo-Tooie got?",
+		"answers": [
+			"E - Everyone",
+			"K-A - Kids to Adults (This rating stopped being used about two years before the original release of Banjo-Tooie on the N64)",
+			"M - Mature"
+		],
+		"correctAnswer": "E - Everyone",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-236",
+		"game": "Banjo-Tooie",
+		"question": "How many letters in My name?",
+		"answers": [
+			"Thirteen Minus Four",
+			"One Plus Seven",
+			"Five Times Two"
+		],
+		"correctAnswer": "Thirteen Minus Four",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-237",
+		"game": "Banjo-Tooie",
+		"question": "Who was winning your pathetic card game?",
+		"answers": [
+			"Bottles",
+			"Mumbo (The game counts Bottles as the correct answer, even though Mumbo was clearly winning!)",
+			"Tooty (she does not appear in this game, other than as a photo in Cloud Cuckooland and as a photo on Banjo's wall)"
+		],
+		"correctAnswer": "Bottles",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-238",
+		"game": "Banjo-Tooie",
+		"question": "What is the Name of the Local Magical Creature?",
+		"answers": [
+			"Global",
+			"Glowbo",
+			"Globule"
+		],
+		"correctAnswer": "Glowbo",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-239",
+		"game": "Banjo-Tooie",
+		"question": "What is my name spelled backward?",
+		"answers": [
+			"Adlitnurg",
+			"Alitnrug",
+			"Addiltnurg"
+		],
+		"correctAnswer": "Adlitnurg",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-240",
+		"game": "Banjo-Tooie",
+		"question": "Which of you take part in the multiplayer quiz?",
+		"answers": [
+			"Banjo, Jamjars, Bottles and Wumba",
+			"Banjo, Mumbo, Jamjars and Wumba",
+			"Banjo, Mumbo, Jamjars and Bottles"
+		],
+		"correctAnswer": "Banjo, Mumbo, Jamjars and Wumba",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-241",
+		"game": "Banjo-Tooie",
+		"question": "What cards did you have during your stupid little card game?",
+		"answers": [
+			"2.2.7.9 and A Jack",
+			"3,4,7, Ace and A King",
+			"4,4,8,10 and A Queen"
+		],
+		"correctAnswer": "2.2.7.9 and A Jack",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-242",
+		"game": "Banjo-Tooie",
+		"question": "Which of Jamjars' abilities cost the least and most to learn?",
+		"answers": [
+			"Grip Grab and Shack Pack",
+			"Egg Aim and Sack Pack",
+			"Egg Aim and Shack Pack"
+		],
+		"correctAnswer": "Egg Aim and Sack Pack",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-243",
+		"game": "Banjo-Tooie",
+		"question": "How many buttons has an official Nintendo Controller?",
+		"answers": [
+			"10",
+			"8",
+			"9"
+		],
+		"correctAnswer": "10",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-244",
+		"game": "Banjo-Tooie",
+		"question": "What is on the license plate of my lovely Digger?",
+		"answers": [
+			"Grunty 1",
+			"Witch 1",
+			"Hag 1"
+		],
+		"correctAnswer": "Hag 1",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-245",
+		"game": "Banjo-Tooie",
+		"question": "What color potion did Klungo never use?",
+		"answers": [
+			"Yellow",
+			"Purple",
+			"Green"
+		],
+		"correctAnswer": "Purple",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-246",
+		"game": "Banjo-Tooie",
+		"question": "Which Jinjo family had the most members?",
+		"answers": [
+			"Pink",
+			"Black",
+			"Brown"
+		],
+		"correctAnswer": "Black",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-247",
+		"game": "Banjo-Tooie",
+		"question": "How many characters live in buildings within Jinjo Village?",
+		"answers": [
+			"46",
+			"49",
+			"50"
+		],
+		"correctAnswer": "50",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-248",
+		"game": "Banjo-Tooie",
+		"question": "Which Jinjo family had 5 members?",
+		"answers": [
+			"Blue",
+			"Red",
+			"Green"
+		],
+		"correctAnswer": "Green",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-249",
+		"game": "Banjo-Tooie",
+		"question": "What Color were King Jingaling's Slippers?",
+		"answers": [
+			"Pink",
+			"Green",
+			"Blue"
+		],
+		"correctAnswer": "Pink",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-250",
+		"game": "Banjo-Tooie",
+		"question": "Which Jinjo family only had one member?",
+		"answers": [
+			"White",
+			"Black",
+			"Yellow"
+		],
+		"correctAnswer": "White",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-251",
+		"game": "Banjo-Tooie",
+		"question": "What color Jinjo was on the front of the Banjo-Kazooie box?",
+		"answers": [
+			"Orange",
+			"Green",
+			"Purple"
+		],
+		"correctAnswer": "Purple",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-252",
+		"game": "Banjo-Tooie",
+		"question": "What color is My scarf?",
+		"answers": [
+			"Red",
+			"Purple",
+			"Green"
+		],
+		"correctAnswer": "Purple",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-253",
+		"game": "Banjo-Tooie",
+		"question": "What number am I thinking of?",
+		"answers": [
+			"One",
+			"Two",
+			"Three"
+		],
+		"correctAnswer": "Two",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-254",
+		"game": "Banjo-Tooie",
+		"question": "Which is these is true?",
+		"answers": [
+			"Jamjars teaches you 27 new moves",
+			"Cheato has lost 24 pages (he lost 25)",
+			"There are 3 yellow Jinjos"
+		],
+		"correctAnswer": "There are 3 yellow Jinjos",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-255",
+		"game": "Banjo-Tooie",
+		"question": "Which Jinjo family house did I demolish with my little digger here?",
+		"answers": [
+			"Pink",
+			"Silver",
+			"Grey"
+		],
+		"correctAnswer": "Grey",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-256",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of my beautiful life-sucking gun?",
+		"answers": [
+			"W.I.L.L.I.A.M.",
+			"B.O.B.",
+			"D.A.V.E."
+		],
+		"correctAnswer": "B.O.B.",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-257",
+		"game": "Banjo-Tooie",
+		"question": "What logo was on Mrs. Bottles' coffee mug?",
+		"answers": [
+			"Banjo Tooie",
+			"Banjo Kazooie",
+			"Donkey Kong 64"
+		],
+		"correctAnswer": "Banjo Tooie",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-258",
+		"game": "Banjo-Tooie",
+		"question": "Who lives in the enormous egg just outside Mayahem Temple?",
+		"answers": [
+			"Cocky the Cockerel",
+			"Hooter the Rooster",
+			"Heggy the Hen"
+		],
+		"correctAnswer": "Heggy the Hen",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-259",
+		"game": "Banjo-Tooie",
+		"question": "What is the total number of legs on all of Humba Wumba's transformations?",
+		"answers": [
+			"14",
+			"12",
+			"16"
+		],
+		"correctAnswer": "12",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-260",
+		"game": "Banjo-Tooie",
+		"question": "What is the National Sport in Mayahem Temple?",
+		"answers": [
+			"Tiddlywinks",
+			"Basketball",
+			"Kickball"
+		],
+		"correctAnswer": "Kickball",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-261",
+		"game": "Banjo-Tooie",
+		"question": "How many sections made up Targitzan in Mayahem Temple?",
+		"answers": [
+			"Five",
+			"Four",
+			"Three"
+		],
+		"correctAnswer": "Five",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-262",
+		"game": "Banjo-Tooie",
+		"question": "Before you met me, which boss character had the most energy?",
+		"answers": [
+			"Old King Coal",
+			"Terry",
+			"Lord Woo Fak Fak"
+		],
+		"correctAnswer": "Old King Coal",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-263",
+		"game": "Banjo-Tooie",
+		"question": "What was the name of Glitter Gulch Mine's prospector?",
+		"answers": [
+			"Gold Bar Bryan",
+			"Bullion Bill",
+			"Klondyke O'Reilly"
+		],
+		"correctAnswer": "Bullion Bill",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-264",
+		"game": "Banjo-Tooie",
+		"question": "What different-colored gem piles were found in Glitter Gulch Mine?",
+		"answers": [
+			"Red, Green and Yellow",
+			"White, Blue and Red",
+			"Blue, Green and Purple"
+		],
+		"correctAnswer": "Blue, Green and Purple",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-265",
+		"game": "Banjo-Tooie",
+		"question": "What was strange about Canary Mary?",
+		"answers": [
+			"She Had Wings",
+			"She Had Two Heads",
+			"She Had Fifteen Legs"
+		],
+		"correctAnswer": "She Had Wings",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-266",
+		"game": "Banjo-Tooie",
+		"question": "Who sold burgers in Witchyworld?",
+		"answers": [
+			"Little Willy",
+			"Medium Moe",
+			"Big Al"
+		],
+		"correctAnswer": "Big Al",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-267",
+		"game": "Banjo-Tooie",
+		"question": "Where was the switch for the burger stand in Witchyworld?",
+		"answers": [
+			"In The Star Spinner Area",
+			"On Top of the Ticket Booth",
+			"Behind the Fries Stand"
+		],
+		"correctAnswer": "On Top of the Ticket Booth",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-268",
+		"game": "Banjo-Tooie",
+		"question": "How many tents were there in Witchyworld?",
+		"answers": [
+			"Two",
+			"Three",
+			"One"
+		],
+		"correctAnswer": "Three",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-269",
+		"game": "Banjo-Tooie",
+		"question": "What are the arch enemies of the Jinjos called?",
+		"answers": [
+			"JooJoos",
+			"Minjos",
+			"Bumjos"
+		],
+		"correctAnswer": "Minjos",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-270",
+		"game": "Banjo-Tooie",
+		"question": "How many sections did The Saucer of Peril ride fly through?",
+		"answers": [
+			"Four",
+			"Five",
+			"Six"
+		],
+		"correctAnswer": "Five",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-271",
+		"game": "Banjo-Tooie",
+		"question": "How did the missing dinosaur get home?",
+		"answers": [
+			"By Plane",
+			"By Sea",
+			"By Train"
+		],
+		"correctAnswer": "By Train",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-272",
+		"game": "Banjo-Tooie",
+		"question": "What color was Mumbo's pad in Jolly Roger's Lagoon?",
+		"answers": [
+			"Green",
+			"Yellow",
+			"Blue"
+		],
+		"correctAnswer": "Yellow",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-273",
+		"game": "Banjo-Tooie",
+		"question": "What type of drink was Captain Blackeye drinking?",
+		"answers": [
+			"Water",
+			"Cappuccino",
+			"Ginger Beer"
+		],
+		"correctAnswer": "Water",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-274",
+		"game": "Banjo-Tooie",
+		"question": "Who was in the painting in Pawno's Emporium?",
+		"answers": [
+			"Brentilda",
+			"Bottles",
+			"Captain Blackeye"
+		],
+		"correctAnswer": "Brentilda",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-275",
+		"game": "Banjo-Tooie",
+		"question": "What was wrong with the kids' pool in Jolly Roger's Lagoon?",
+		"answers": [
+			"It was Too Small",
+			"It Was full of Shopping Carts and Car Tires",
+			"It Was Cold and Full of Toxic Waste"
+		],
+		"correctAnswer": "It Was Cold and Full of Toxic Waste",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-276",
+		"game": "Banjo-Tooie",
+		"question": "How many members of the Unga Bunga tribe were there?",
+		"answers": [
+			"Two",
+			"Three",
+			"Four"
+		],
+		"correctAnswer": "Three",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-277",
+		"game": "Banjo-Tooie",
+		"question": "Why was big Terry unhappy?",
+		"answers": [
+			"His Eggs Had Been Stolen",
+			"His Nuts Had Been Stolen",
+			"His Crisps Had Been Stolen"
+		],
+		"correctAnswer": "His Eggs Had Been Stolen",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-278",
+		"game": "Banjo-Tooie",
+		"question": "How many Battery-Operated Doors were there in my factory?",
+		"answers": [
+			"Four",
+			"Five",
+			"Six"
+		],
+		"correctAnswer": "Four",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-279",
+		"game": "Banjo-Tooie",
+		"question": "What was blocking up the vents in the factory sewers?",
+		"answers": [
+			"Clonkers",
+			"Clankers",
+			"Clinkers"
+		],
+		"correctAnswer": "Clinkers",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-280",
+		"game": "Banjo-Tooie",
+		"question": "Who is Boggy?",
+		"answers": [
+			"A Silly Hippo (that is Captain Blubber, though how silly he is is up to the player)",
+			"A Polar Bear",
+			"A Toilet (that is Loggo)"
+		],
+		"correctAnswer": "A Polar Bear",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-281",
+		"game": "Banjo-Tooie",
+		"question": "What did the dragon brothers want on Hailfire Peaks?",
+		"answers": [
+			"Pizza",
+			"Doughnuts",
+			"Pork Rinds"
+		],
+		"correctAnswer": "Pizza",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-282",
+		"game": "Banjo-Tooie",
+		"question": "What was Biggafoot guarding in the icy side of Hailfire Peaks?",
+		"answers": [
+			"A Jiggy",
+			"Some Golden Eggs",
+			"A Pair of Claw Clamber Boots"
+		],
+		"correctAnswer": "A Pair of Claw Clamber Boots",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-283",
+		"game": "Banjo-Tooie",
+		"question": "What was on the empty bottle in the trash can on Cloud Cuckooland?",
+		"answers": [
+			"Jolly's Juice",
+			"Cheato's Cheapo Cola",
+			"Blobby's Brew"
+		],
+		"correctAnswer": "Jolly's Juice",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-284",
+		"game": "Banjo-Tooie",
+		"question": "What was the name of my excellent and entertaining quiz?",
+		"answers": [
+			"Tower of Trivia",
+			"Tower of Triumph",
+			"Tower of Tragedy"
+		],
+		"correctAnswer": "Tower of Tragedy",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-285",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of my cauldron located in the gun chamber?",
+		"answers": [
+			"Dingpot",
+			"Dungpot",
+			"Cold Ron"
+		],
+		"correctAnswer": "Dingpot",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-286",
+		"game": "Banjo-Tooie",
+		"question": "How many Jiggies did you need to open the door that led up here?",
+		"answers": [
+			"65",
+			"70",
+			"75"
+		],
+		"correctAnswer": "70",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-287",
+		"game": "Banjo-Tooie",
+		"question": "What was the first word I said when you got up here?",
+		"answers": [
+			"You're",
+			"Finally",
+			"Hey!"
+		],
+		"correctAnswer": "Finally",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-288",
+		"game": "Banjo-Tooie",
+		"question": "What are Banjo and Kazooie doing on the the Banjo-Tooie Arcade Box?",
+		"answers": [
+			"Cooking",
+			"Flying",
+			"Playing Cards"
+		],
+		"correctAnswer": "Flying",
+		"questionType": "general"
+	},
+	{
+		"id": "BT-289",
+		"game": "Banjo-Tooie",
+		"question": "What is the name of the latest Banjo and Kazooie adventure?",
+		"answers": [
+			"Banjo-Kazooie: Nuts & Bolts",
+			"Banjo-Threeie",
+			"Banjo-Kaboomie"
+		],
+		"correctAnswer": "Banjo-Kazooie: Nuts & Bolts",
+		"questionType": "general"
+	}
+]
